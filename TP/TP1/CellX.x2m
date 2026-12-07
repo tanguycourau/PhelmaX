@@ -25,7 +25,7 @@
 
 
    MODULE GEO: PSP: END: NXT: ASM: FLU: DELETE: USS:
-          SYBILT: EDI:  ;                  ! GEO pour la construction de la geo
+          SYBILT: EDI: SHI: ;              ! GEO pour la construction de la geo
                                            ! PSP pour l'edition de figure
                                            ! NXT pour le tracking
                                            ! ASM pour le calcul des Pij
@@ -58,35 +58,37 @@
     NXTTracking Lignes := NXT: GeoCell :: EDIT 0
                                           LONG
                                           TISO 7 75.0  ;
-    SYBILTrk := SYBILT: GeoCell :: EDIT 0 DP01 MAXR 500 MAXZ 1000000 ;
-    ECHO "Calcul Tracking OK" ;
+*---
+*  Self-Shielding calculation 
+*---					  
+    XSLib := SHI: XSLib NXTTracking Lignes :: ;
 
-    * ImgGeo2 := PSP: NXTTracking :: EDIT 1
-    *                              TYPE MIXTURE ;
-    XSLibAutop := USS: XSLib SYBILTrk :: EDIT 0 PASS 3 MAXST 100 ;
+
+
+
+* SYBILTrk := SYBILT: GeoCell :: EDIT 0 DP01 MAXR 500 MAXZ 1000000 ;
+* ECHO "Calcul Tracking OK" ;
+
+* * ImgGeo2 := PSP: NXTTracking :: EDIT 1
+* *                              TYPE MIXTURE ;
+* XSLibAutop := USS: XSLib SYBILTrk :: EDIT 0 PASS 3 MAXST 100 ;
     ECHO "Calcul Autop OK" ;
 
-    Pij := ASM: XSLibAutop NXTTracking Lignes :: EDIT 0 ;
+    Pij := ASM: XSLib NXTTracking Lignes :: EDIT 0 ;
     ECHO "Calcul Pij OK" ;
-    Flx := FLU: Pij XSLibAutop NXTTracking :: TYPE K ;
-
-    Edition := EDI: Flx XSLibAutop NXTTracking :: EDIT 5
-    MERG COMP COND 20.0E6 SAVE ;
-    Flx Edition := DELETE: Flx Edition ;
-
-    Flx := FLU: Pij XSLibAutop NXTTracking :: TYPE B B1 SIGS ;
-    Edition := EDI: Flx XSLibAutop NXTTracking :: EDIT 5
+    Flx := FLU: Pij XSLib NXTTracking :: TYPE K ; ! B B1 SIGS ; 
+    Edition := EDI: Flx XSLib NXTTracking :: EDIT 5
     MERG COMP COND 20.0E6 SAVE ;
     Edition := DELETE: Edition ;
 
 
 
-    Edition := EDI: Flx XSLibAutop NXTTracking :: EDIT 0
+    Edition := EDI:  Flx XSLib NXTTracking :: EDIT 0
     MERG COMP COND NONE SAVE ;
     Edit := Edition ;
-
+    Flx Edition := DELETE: Flx Edition ;
     Pij := DELETE: Pij ;
-    SYBILTrk := DELETE: SYBILTrk ;
+*    SYBILTrk := DELETE: SYBILTrk ;
     Lignes := DELETE: Lignes ;
 
 ECHO "terminee" ;
