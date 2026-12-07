@@ -16,28 +16,26 @@
                 Pij Flx Edition ;          ! Pij, Flux et Edition
 
    SEQ_BINARY Lignes  ;                    ! Binaire pour les segments d'integration
-   SEQ_ASCII ImgGeo :: FILE 'Fig1.ps' ;
-   SEQ_ASCII ImgGeo2 :: FILE 'Fig2.ps' ;   ! Nom fichiers figure
+   SEQ_ASCII ImgGeo :: FILE 'Fig1.ps' ;    ! Nom fichiers figure
    SEQ_ASCII Edit :: FILE './edit' ;       ! Fichier de sortie pour Edition
 
    PROCEDURE GeoCellule                    ! Fonction pour la construction de la cellule
              MixFuelXell ;                 ! Fonction pour la definition des materiaux
 
 
-   MODULE GEO: PSP: END: NXT: ASM: FLU: DELETE: USS:
-          SYBILT: EDI: SHI: ;              ! GEO pour la construction de la geo
+   MODULE GEO: PSP: END: NXT: ASM: FLU: DELETE: 
+           EDI: SHI: ;                     ! GEO pour la construction de la geo
                                            ! PSP pour l'edition de figure
                                            ! NXT pour le tracking
                                            ! ASM pour le calcul des Pij
                                            ! FLU pour la resolution du transport
-                                           ! USS pour l'autoprotection
-                                           ! SYBILT pour le tracking de l'autop
+                                           ! SHI pour l'autoprotection
                                            ! EDI pour l'edition des sorties
 
 *---------------------------------------------------------------------------
 * Definition des variables
 *---------------------------------------------------------------------------
-    STRING Library := "L99j3p1" ;         ! Pour les donnees nucleaire
+    STRING Library := "L99j3p1" ;          ! Pour les donnees nucleaire
     REAL Enri      := 3.25E-2   ;
     REAL ppmB      := 650.0     ;
     REAL FuelTemp  := 900.0     ;
@@ -63,8 +61,8 @@
 *---  
     XSLib := SHI: XSLib NXTTracking Lignes :: ;
 
-*    ImgGeo2 := PSP: NXTTracking :: EDIT 1
-*                              TYPE MIXTURE ;
+*    ImgGeo := PSP: NXTTracking :: EDIT 1
+*                             TYPE MIXTURE ;
     ECHO "Calcul Autop OK" ;
 
     Pij := ASM: XSLib NXTTracking Lignes :: EDIT 0 ;
