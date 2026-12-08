@@ -2,7 +2,7 @@
 *
 * Premier input DRAGON
 *
-* Avec procedure "GeoCellule" et "MixFuelXell"
+* Avec procedure "GeoCellule" et "MixFuelCell"
 *
 *---------------------------------------------------------------------------
 
@@ -54,9 +54,9 @@
 * Tracking Calcul Pij et Calcul Flux
 *---------------------------------------------------------------------------
     NXTTracking Lignes := NXT: GeoCell :: EDIT 0 LONG TISO 7 75.0  ;
-*---
-*  Self-Shielding calculation
-*---
+    *---
+    *  Self-Shielding calculation
+    *---
     XSLib := SHI: XSLib NXTTracking Lignes :: ;
 
     ImgGeo := PSP: NXTTracking :: EDIT 1 TYPE REGION ;
@@ -66,16 +66,15 @@
     ECHO "Calcul Pij OK" ;
     Flx := FLU: Pij XSLib NXTTracking :: TYPE K  ;
 *    Flx := FLU: Pij XSLib NXTTracking :: TYPE  B B1 SIGS ;
-*---
-* One group XS homogenization
-*---
-*
+    *---
+    * One group XS homogenization
+    *---
     Edition := EDI: Flx XSLib NXTTracking :: EDIT 5
     MERG COMP COND 20.0E6 SAVE ;
     Edition := DELETE: Edition ;
-*---
-* Spatial Homogenization (without condensation)
-*--
+    *---
+    * Spatial Homogenization (without condensation)
+    *--
     Edition := EDI:  Flx XSLib NXTTracking :: EDIT 0
     MERG COMP COND NONE SAVE ;
     Edit := Edition ;
