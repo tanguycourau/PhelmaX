@@ -46,7 +46,7 @@
     GeoCell  := GeoCellule :: <<SPLITXY>> ;
     ECHO "Geometrie OK" ;
 
-    XSLib := MixFuelXell :: <<Library>> <<Enri>> <<ppmB>>
+    XSLib := MixFuelCell :: <<Library>> <<Enri>> <<ppmB>>
     <<FuelTemp>> <<ModTemp>> ;
     ECHO "Definition des mixtures OK" ;
 
