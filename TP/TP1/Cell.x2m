@@ -41,7 +41,7 @@
     REAL FuelTemp   := 900.0     ;
     REAL ModTemp    := 569.55    ;
     INTEGER SPLITXY := 1         ;          ! Raffinement de la géométrie*
-    STRING SOLVER   := "PIJ"     ; 
+    STRING SOLVER   := "PIJ"     ;          ! Choix du solver     
 *---------------------------------------------------------------------------
 * Definition de la geometrie
 *---------------------------------------------------------------------------
@@ -70,16 +70,12 @@
      Flx := FLU: Systeme XSLib NXTTracking :: TYPE K  ;
 *    Flx := FLU: Systeme XSLib NXTTracking :: TYPE  B B1 SIGS ;
     ELSE
-*     MOCTracking LignesMOC := NXT: GeoCell :: EDIT 0 LONG TISO 7 75.0  ;
-*     MOCTracking := MCCGT: MOCTracking LignesMOC GeoCell :: EDIT 0 ;
-*     SystemeMOC := ASM: XSLib MOCTracking LignesMOC :: EDIT 0 ARM ;
-*     FluxMOC := FLU: XSLib MOCTracking SystemeMOC Lignes :: TYPE K ;
-
-*      NXTTracking := MCCGT: NXTTracking Lignes GeoCell :: EDIT 0 ;
-*      Systeme := ASM: XSLib NXTTracking LignesMOC :: EDIT 0 ARM ;
+      NXTTracking := MCCGT: NXTTracking Lignes GeoCell :: EDIT 0 ;
+      Systeme := ASM: XSLib NXTTracking Lignes :: EDIT 0 ARM ;
+      ECHO "Calcul MOC OK" ;
+      Flx := FLU: XSLib NXTTracking Systeme Lignes :: TYPE K ;
     ENDIF ;
     
-
     *---
     * One group XS homogenization
     *---
