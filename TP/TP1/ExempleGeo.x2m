@@ -4,21 +4,19 @@
 *
 *---------------------------------------------------------------------------
 
-
 *---------------------------------------------------------------------------
 * Declaration des objets, des fichiers et des procedures
 *---------------------------------------------------------------------------
 
-    LINKED_LIST GEOMETRY1 GEOMETRY2 GEOMETRY3 ;     ! Les objets qui définissent les geometries
+   LINKED_LIST GEOMETRY1 GEOMETRY2 GEOMETRY3 ;     ! Les objets qui definissent les geometries
+   
+   MODULE GEO:                           ! Pour construire les geometries 
+          PSP:                           ! Pour generer l'image au format PS.
+          END: ;
 
     SEQ_ASCII ImgGeo1 :: FILE 'Fig1.ps' ;
     SEQ_ASCII ImgGeo2 :: FILE 'Fig2.ps' ;
     SEQ_ASCII ImgGeo3 :: FILE 'Fig3.ps' ; ! Nom fichiers des figures
-
-    MODULE GEO:                           ! Pour construire les geometries
-           PSP:                           ! Pour generer l'image au format PS.
-           END: ;
-
 
 *---------------------------------------------------------------------------
 * Definission des rayons
@@ -28,13 +26,13 @@
     REAL R1 := R4 0.5 SQRT * ;
     REAL R2 := R4 0.8 SQRT * ;
     REAL R3 := R4 0.95 SQRT * ;
-    REAL RG := 0.4798 ;
+    REAL RG := 0.4798 ; 
 
 *---------------------------------------------------------------------------
 * Construction des geometrie
 *---------------------------------------------------------------------------
-
-    GEOMETRY1 := GEO: :: CARCEL 2
+    
+    GEOMETRY1 := GEO: :: CARCEL 3
                          X- REFL X+ REFL MESHX 0.0 1.26472
                          Y- REFL Y+ REFL MESHY 0.0 1.26472
                          RADIUS 0.0 <<R4>> <<RG>> 0.625
@@ -45,19 +43,18 @@
                          Y- REFL Y+ REFL MESHY 0.0 1.26472
                          MIX 1 ;
 
-    GeoCell := GEO: :: CARCEL 6
-                       X- REFL X+ REFL MESHX 0.0 1.26472
-                       Y- REFL Y+ REFL MESHY 0.0 1.26472
+    GEOMETRY3 := GEO: :: CARCEL 6
+                       X- REFL X+ REFL MESHX 0.0 1.26472 SPLITX 4
+                       Y- REFL Y+ REFL MESHY 0.0 1.26472 SPLITY 4
                        RADIUS 0.0  <<R1>> <<R2>> <<R3>> <<R4>> <<RG>> 0.625
-                       MIX 1 2 3 4 5 6 6 ;  ! Pour l'evolution
+                       MIX 1 2 3 4 5 6 6 ;
 
 *---------------------------------------------------------------------------
 * Visualisation des geom
 *---------------------------------------------------------------------------
 
-    ImGeo1 := PSP: GEOMETRY1 :: TYPE MIXTURE ;
-    ImGeo2 := PSP: GEOMETRY2 :: TYPE MIXTURE ;
-    ImGeo3 := PSP: GEOMETRY2 :: TYPE MIXTURE ;
-
-
+    ImgGeo1 := PSP: GEOMETRY1 :: TYPE MIXTURE ;
+    ImgGeo2 := PSP: GEOMETRY2 :: TYPE MIXTURE ;
+    ImgGeo3 := PSP: GEOMETRY3 :: TYPE MIXTURE ;
+    
     END: ;

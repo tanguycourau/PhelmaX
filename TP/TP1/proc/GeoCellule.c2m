@@ -1,4 +1,4 @@
-*----
+**----
 *
 *  Input data   :
 *
@@ -9,6 +9,9 @@
 
 PARAMETER GeoCell ::
 ::: LINKED_LIST GeoCell  ; ;
+
+INTEGER SPLITXY ;
+:: >>SPLITXY<< ;
 
 *----
 *  Rayons
@@ -25,8 +28,8 @@ REAL RG := 0.4798 ;
 MODULE END: GEO: ;
 
 GeoCell := GEO: :: CARCEL 6
- X- REFL X+ REFL MESHX 0.0 1.26472
- Y- REFL Y+ REFL MESHY 0.0 1.26472
+ X- REFL X+ REFL MESHX 0.0 1.26472 SPLITX <<SPLITXY>>
+ Y- REFL Y+ REFL MESHY 0.0 1.26472 SPLITY <<SPLITXY>>
  RADIUS 0.0  <<R1>> <<R2>> <<R3>> <<R4>> <<RG>> 0.625
  MIX 1 2 3 4 5 6 6 ;
 

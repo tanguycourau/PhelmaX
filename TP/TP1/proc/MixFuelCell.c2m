@@ -15,7 +15,10 @@ REAL Enri ;
 :: >>Enri<< ;
 REAL ppmB ;
 :: >>ppmB<< ;
-
+REAL FuelTemp ;
+::  >>FuelTemp<< ;
+REAL ModTemp ;
+::  >>ModTemp<< ;
 *----
 *  Modules
 *----
@@ -24,15 +27,11 @@ MODULE  LIB: END: UTL: INFO: DELETE: ;
 *----
 *  Parametres
 *----
-REAL FuelTemp := 900.0  ;
 REAL FuelDens := 10.4   ;
 REAL CladTemp := 633.0  ;
-REAL ModTemp  := 569.55 ;
-REAL ModDens  := 0.7 ;
-
 * Calcul des propriétés des matériaux
-REAL pct_B10          pct_B11 :=
-     0.1990           0.8010  ;
+REAL pct_B10   pct_B11 :=
+     0.1990    0.8010  ;
 REAL ppmb := ppmB 1.0E-6 * ; ! Correction de la la fraction de bore
 
 REAL Enrich := Enri 100.0 * ;
@@ -91,7 +90,6 @@ ECHO "w_HH2O w_OH2O w_B10H2O w_B11H2O"  w_HH2O w_OH2O w_B10H2O w_B11H2O ;
 XSLib := LIB: ::
    EDIT 1
    NMIX 6 CTRA APOL
-   SUBG
    DEPL LIB: DRAGON FIL: <<Library>>
    MIXS LIB: DRAGON FIL: <<Library>>
    MIX 1 <<FuelTemp>> <<FuelDens>>
@@ -136,7 +134,6 @@ XSLib := LIB: ::
     B10 = B10       <<w_B10H2O>> NOEV
     B11 = B11       <<w_B11H2O>> NOEV
 ;
-
 
 
 END: ;
