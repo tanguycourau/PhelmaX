@@ -11,11 +11,12 @@
 *---------------------------------------------------------------------------
 
    LINKED_LIST GeoCell                     ! Geometrie consideree
-                NXTTracking                ! Tracking pour les lignes d'integration
-                XSLib                      ! XS par milieu
-                Pij Flx Edition ;          ! Pij, Flux et Edition
+                NXTTracking MOCTracking    ! Tracking pour les lignes d'integration
+                XSLib Systeme              ! XS par milieu
+                Pij Flx FluxMOC Edition ;  ! Pij, Flux et Edition
+		
 
-   SEQ_BINARY Lignes  ;                    ! Binaire pour les segments d'integration
+   SEQ_BINARY Lignes LignesMOC ;           ! Binaire pour les segments d'integration
    SEQ_ASCII ImgGeo :: FILE 'Fig1.ps' ;    ! Nom fichiers figure
    SEQ_ASCII Edit :: FILE './edit' ;       ! Fichier de sortie pour Edition
 
@@ -23,7 +24,7 @@
              MixFuelCell ;                 ! Fonction pour la definition des materiaux
 
    MODULE GEO: PSP: END: NXT: ASM: FLU: DELETE:
-           EDI: SHI: ;                     ! GEO pour la construction de la geo
+           EDI: SHI: MCCGT: ;              ! GEO pour la construction de la geo
                                            ! PSP pour l'edition de figure
                                            ! NXT pour le tracking
                                            ! ASM pour le calcul des Pij
@@ -39,7 +40,8 @@
     REAL ppmB       := 650.0     ;
     REAL FuelTemp   := 900.0     ;
     REAL ModTemp    := 569.55    ;
-    INTEGER SPLITXY := 1         ;          ! Raffinement de la géométrie
+    INTEGER SPLITXY := 1         ;          ! Raffinement de la géométrie*
+    STRING SOLVER   := "PIJ"     ; 
 *---------------------------------------------------------------------------
 * Definition de la geometrie
 *---------------------------------------------------------------------------
@@ -62,25 +64,35 @@
     ImgGeo := PSP: NXTTracking :: EDIT 1 TYPE REGION ;
     ECHO "Calcul Autop OK" ;
 
-    Pij := ASM: XSLib NXTTracking Lignes :: EDIT 0 ;
-    ECHO "Calcul Pij OK" ;
-    Flx := FLU: Pij XSLib NXTTracking :: TYPE K  ;
-*    Flx := FLU: Pij XSLib NXTTracking :: TYPE  B B1 SIGS ;
+    IF SOLVER "PIJ" =  THEN
+     Systeme := ASM: XSLib NXTTracking Lignes :: EDIT 0 ;
+     ECHO "Calcul Pij OK" ;
+     Flx := FLU: Systeme XSLib NXTTracking :: TYPE K  ;
+*    Flx := FLU: Systeme XSLib NXTTracking :: TYPE  B B1 SIGS ;
+    ELSE
+*     MOCTracking LignesMOC := NXT: GeoCell :: EDIT 0 LONG TISO 7 75.0  ;
+*     MOCTracking := MCCGT: MOCTracking LignesMOC GeoCell :: EDIT 0 ;
+*     SystemeMOC := ASM: XSLib MOCTracking LignesMOC :: EDIT 0 ARM ;
+*     FluxMOC := FLU: XSLib MOCTracking SystemeMOC Lignes :: TYPE K ;
+
+*      NXTTracking := MCCGT: NXTTracking Lignes GeoCell :: EDIT 0 ;
+*      Systeme := ASM: XSLib NXTTracking LignesMOC :: EDIT 0 ARM ;
+    ENDIF ;
+    
+
     *---
     * One group XS homogenization
     *---
     Edition := EDI: Flx XSLib NXTTracking :: EDIT 5
-    MERG COMP COND 20.0E6 SAVE ;
+      MERG COMP COND 20.0E6 SAVE ;
     Edition := DELETE: Edition ;
     *---
     * Spatial Homogenization (without condensation)
     *--
-    Edition := EDI:  Flx XSLib NXTTracking :: EDIT 0
-    MERG COMP COND NONE SAVE ;
-    Edit := Edition ;
-
-    Flx Edition Pij Lignes := DELETE: Flx Edition Pij Lignes ;
-
+    Edition := EDI: Flx XSLib NXTTracking :: EDIT 0
+      MERG COMP COND NONE SAVE ;
+    Edit := Edition ;    
+    Flx Edition Systeme Lignes := DELETE: Flx Edition Systeme Lignes ;
 
 ECHO "terminee" ;
 END: ;
