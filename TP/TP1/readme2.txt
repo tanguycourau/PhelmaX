@@ -6,3 +6,5 @@ Voir fichier de travail CellX.c2m
 5/ Proposition : fusionner Cell et EditionCell, supprimer Buckling et Celltransport, modifier Geom et supprimer Cell1zone !
 
 
+Inconvenient : l'autop devient très longue pour le caclcul d'assemblage
+
