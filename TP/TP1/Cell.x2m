@@ -40,7 +40,7 @@
     REAL ppmB       := 650.0     ;
     REAL FuelTemp   := 900.0     ;
     REAL ModTemp    := 569.55    ;
-    INTEGER SPLITXY := 1         ;          ! Raffinement de la géométrie*
+    INTEGER SPLITXY := 1         ;          ! Raffinement de la géométrie
     STRING SOLVER   := "PIJ"     ;          ! Choix du solver     
 *---------------------------------------------------------------------------
 * Definition de la geometrie
