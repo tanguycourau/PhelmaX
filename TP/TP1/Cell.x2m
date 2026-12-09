@@ -11,12 +11,12 @@
 *---------------------------------------------------------------------------
 
    LINKED_LIST GeoCell                     ! Geometrie consideree
-                NXTTracking MOCTracking    ! Tracking pour les lignes d'integration
+                NXTTracking                ! Tracking pour les lignes d'integration
                 XSLib Systeme              ! XS par milieu
-                Pij Flx FluxMOC Edition ;  ! Pij, Flux et Edition
+                Pij Flx  Edition ;         ! Pij, Flux et Edition
 		
 
-   SEQ_BINARY Lignes LignesMOC ;           ! Binaire pour les segments d'integration
+   SEQ_BINARY Lignes ;                     ! Binaire pour les segments d'integration
    SEQ_ASCII ImgGeo :: FILE 'Fig1.ps' ;    ! Nom fichiers figure
    SEQ_ASCII Edit :: FILE './edit' ;       ! Fichier de sortie pour Edition
 

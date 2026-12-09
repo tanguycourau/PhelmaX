@@ -27,7 +27,7 @@
              MixFuelCell ;                 ! Fonction pour la definition des materiaux
 
 
-   MODULE GEO: PSP: END: NXT: ASM: FLU: DELETE: USS:
+   MODULE GEO: PSP: END: NXT: ASM: FLU: DELETE: SHI:
           SYBILT: EDI:   ;                 ! GEO pour la construction de la geo
                                            ! PSP pour l'edition de figure
                                            ! NXT pour le tracking
@@ -43,34 +43,35 @@
     STRING Library := "L99j3p1" ;         ! Pour les donnees nucleaire
     REAL Enri      := 3.25E-2    ;
     REAL ppmB      := 650.0        ;
-
+    REAL FuelTemp   := 900.0     ;
+    REAL ModTemp    := 569.55    ;
 
 *---------------------------------------------------------------------------
 * Definition de la geometrie
 *---------------------------------------------------------------------------
-    GeoCell  := GeoCellule :: ;
+    GeoCell  := GeoCellule :: 1 ;
     GeoAss GeoBis  := Geometries :: ;
     ECHO "Geometrie OK" ;
 
-    XSLib := MixFuelCell :: <<Library>> <<Enri>> <<ppmB>>  ;
+    XSLib := MixFuelCell :: <<Library>> <<Enri>> <<ppmB>>
+    <<FuelTemp>>    <<ModTemp>>  ;
     ECHO "Definition des mixtures OK" ;
 
 *---------------------------------------------------------------------------
 * Tracking Calcul Pij et Calcul Flux
 *---------------------------------------------------------------------------
     NXTTracking Lignes := NXT: GeoAss :: EDIT 0 TISO 5 50.0 ;
-    SYBILTrk := SYBILT: GeoCell :: EDIT 0 DP01 MAXR 500 MAXZ 1000000 ;
     ECHO "Calcul Tracking OK" ;
 
-    XSLibAutop := USS: XSLib SYBILTrk :: EDIT 0 PASS 3 MAXST 100 ;
+    XSLib := SHI: XSLib NXTTracking Lignes :: ;
     ECHO "Calcul Autop OK" ;
 
-    Pij := ASM: XSLibAutop NXTTracking Lignes :: EDIT 0 ;
+    Pij := ASM: XSLib NXTTracking Lignes :: EDIT 0 ;
     ECHO "Calcul Pij OK" ;
 
-    Flx := FLU: Pij XSLibAutop NXTTracking :: TYPE B B1 SIGS ;
+    Flx := FLU: Pij XSLib NXTTracking :: TYPE B B1 SIGS ;
     ECHO "Calcul Flux OK" ;
-    Edition := EDI: Flx XSLibAutop NXTTracking :: EDIT 0
+    Edition := EDI: Flx XSLib NXTTracking :: EDIT 0
     MERG COMP COND NONE SAVE ;
     Edit := Edition ;
 
