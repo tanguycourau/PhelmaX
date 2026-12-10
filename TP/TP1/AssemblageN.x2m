@@ -11,8 +11,8 @@
 *---------------------------------------------------------------------------
 
     LINKED_LIST GeoCell GeoAss GeoBis      ! Geometries considerees
-                NXTTracking SYBILTrk       ! Tracking pour les lignes d'integration
-                XSLib XSLibAutop           ! XS par milieu
+                NXTTracking                ! Tracking
+                XSLib                      ! XS par milieu
                 Pij Flx Edition ;          ! Pij, Flux et Edition
 
    SEQ_BINARY Lignes ;                     ! Binaire pour les segments d'integration
@@ -27,14 +27,13 @@
              MixFuelCell ;                 ! Fonction pour la definition des materiaux
 
 
-   MODULE GEO: PSP: END: NXT: ASM: FLU: DELETE: SHI:
-          SYBILT: EDI:   ;                 ! GEO pour la construction de la geo
+   MODULE GEO: PSP: END: NXT: ASM: FLU: DELETE:
+          SHI: EDI: ;                      ! GEO pour la construction de la geo
                                            ! PSP pour l'edition de figure
                                            ! NXT pour le tracking
                                            ! ASM pour le calcul des Pij
                                            ! FLU pour la resolution du transport
                                            ! SHI pour l'autoprotection
-                                           ! SYBILT pour le tracking de l'autop
                                            ! EDI pour l'edition
 
 *---------------------------------------------------------------------------
@@ -60,10 +59,9 @@
 * Tracking Calcul Pij et Calcul Flux
 *---------------------------------------------------------------------------
     NXTTracking Lignes := NXT: GeoAss :: EDIT 0 TISO 5 50.0 ;
-    SYBILTrk := SYBILT: GeoCell :: EDIT 0 DP01 MAXR 500 MAXZ 1000000 ;
     ECHO "Calcul Tracking OK" ;
 
-    XSLib := SHI: XSLib SYBILTrk :: ;
+    XSLib := SHI: XSLib NXTTracking Lignes :: ; ! Autop sur la même géométrie
     ECHO "Calcul Autop OK" ;
 
     Pij := ASM: XSLib NXTTracking Lignes :: EDIT 0 ;

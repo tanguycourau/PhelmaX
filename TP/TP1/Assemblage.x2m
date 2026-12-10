@@ -60,9 +60,10 @@
 * Tracking Calcul Pij et Calcul Flux
 *---------------------------------------------------------------------------
     NXTTracking Lignes := NXT: GeoAss :: EDIT 0 TISO 5 50.0 ;
+    SYBILTrk := SYBILT: GeoCell :: EDIT 0 DP01 MAXR 500 MAXZ 1000000 ;
     ECHO "Calcul Tracking OK" ;
 
-    XSLib := SHI: XSLib NXTTracking Lignes :: ;
+    XSLib := SHI: XSLib SYBILTrk :: ; ! Autop sur une géométrie multicellule
     ECHO "Calcul Autop OK" ;
 
     Pij := ASM: XSLib NXTTracking Lignes :: EDIT 0 ;
