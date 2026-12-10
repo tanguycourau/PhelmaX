@@ -10,8 +10,8 @@ Auquel cas :
   SUBG
 - Modifier l'appel à SHI et le remplacer par 
   XSLibAutop := USS: XSLib SYBILTrk :: EDIT 0 PASS 3 MAXST 100 ;
-
-
+  XSLib := DELETE: XSLib ;
+  XSLib := XSLibAutop ;
 
 
 
