@@ -44,7 +44,7 @@
     REAL Enri      := 3.25E-2    ;
     REAL ppmB      := 650.0        ;
     REAL FuelTemp  := 900.0 ;
-    REAL ModTemp   := 700.0 ;
+    REAL ModTemp   := 569.55 ;
 
 
 *---------------------------------------------------------------------------
@@ -54,8 +54,7 @@
     GeoAss GeoBis  := Geometries :: ;
     ECHO "Geometrie OK" ;
 
-    XSLib := MixFuelCellS :: <<Library>> <<Enri>> <<ppmB>>
-             <<FuelTemp>> <<ModTemp>> ;
+    XSLib := MixFuelCellS :: <<Library>> <<Enri>> <<ppmB>> <<FuelTemp>> <<ModTemp>> ;
     ECHO "Definition des mixtures OK" ;
 
 *---------------------------------------------------------------------------

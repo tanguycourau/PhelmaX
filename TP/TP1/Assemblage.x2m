@@ -53,8 +53,7 @@
     GeoAss GeoBis  := Geometries :: ;
     ECHO "Geometrie OK" ;
 
-    XSLib := MixFuelCell :: <<Library>> <<Enri>> <<ppmB>>
-    <<FuelTemp>>    <<ModTemp>>  ;
+    XSLib := MixFuelCell :: <<Library>> <<Enri>> <<ppmB>> <<FuelTemp>> <<ModTemp>>  ;
     ECHO "Definition des mixtures OK" ;
 
 *---------------------------------------------------------------------------
