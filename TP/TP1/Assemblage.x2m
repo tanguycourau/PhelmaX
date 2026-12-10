@@ -27,13 +27,13 @@
              MixFuelCell ;                 ! Fonction pour la definition des materiaux
 
 
-   MODULE GEO: PSP: END: NXT: ASM: FLU: DELETE: SHI:
-          SYBILT: EDI:   ;                 ! GEO pour la construction de la geo
+   MODULE GEO: PSP: END: NXT: ASM: FLU: DELETE:
+          USS: SYBILT: EDI:   ;            ! GEO pour la construction de la geo
                                            ! PSP pour l'edition de figure
                                            ! NXT pour le tracking
                                            ! ASM pour le calcul des Pij
                                            ! FLU pour la resolution du transport
-                                           ! SHI pour l'autoprotection
+                                           ! USS pour l'autoprotection
                                            ! SYBILT pour le tracking de l'autop
                                            ! EDI pour l'edition
 
@@ -63,7 +63,9 @@
     SYBILTrk := SYBILT: GeoCell :: EDIT 0 DP01 MAXR 500 MAXZ 1000000 ;
     ECHO "Calcul Tracking OK" ;
 
-    XSLib := SHI: XSLib SYBILTrk :: ; ! Autop sur une géométrie multicellule
+    XSLibAutop := USS: XSLib SYBILTrk :: EDIT 0 PASS 3 MAXST 10 ; ! Autop sur une géométrie multicellule
+    XSLib := DELETE: XSLib ;
+    XSLib := XSLibAutop ;
     ECHO "Calcul Autop OK" ;
 
     Pij := ASM: XSLib NXTTracking Lignes :: EDIT 0 ;

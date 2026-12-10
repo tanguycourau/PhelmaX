@@ -12,9 +12,8 @@
 
    LINKED_LIST GeoCell                     ! Geometrie consideree
                 NXTTracking                ! Tracking pour les lignes d'integration
-                XSLib Systeme              ! XS par milieu
+                XSLib XSLibAutop Systeme   ! XS par milieu
                 Pij Flx  Edition ;         ! Pij, Flux et Edition
-		
 
    SEQ_BINARY Lignes ;                     ! Binaire pour les segments d'integration
    SEQ_ASCII ImgGeo :: FILE 'Fig1.ps' ;    ! Nom fichiers figure
@@ -23,14 +22,15 @@
    PROCEDURE GeoCellule                    ! Fonction pour la construction de la cellule
              MixFuelCell ;                 ! Fonction pour la definition des materiaux
 
-   MODULE GEO: PSP: END: NXT: ASM: FLU: DELETE:
-           EDI: SHI: MCCGT: ;              ! GEO pour la construction de la geo
+   MODULE GEO: PSP: END: NXT: ASM: FLU: 
+          DELETE: EDI: USS: MCCGT: ;       ! GEO pour la construction de la geo
                                            ! PSP pour l'edition de figure
                                            ! NXT pour le tracking
                                            ! ASM pour le calcul des Pij
                                            ! FLU pour la resolution du transport
-                                           ! SHI pour l'autoprotection
+                                           ! USS pour l'autoprotection
                                            ! EDI pour l'edition des sorties
+                                           ! MCCGT pour la méthode MOC 
 
 *---------------------------------------------------------------------------
 * Definition des variables
@@ -41,39 +41,41 @@
     REAL FuelTemp   := 900.0     ;
     REAL ModTemp    := 569.55    ;
     INTEGER SPLITXY := 1         ;          ! Raffinement de la géométrie
-    STRING SOLVER   := "PIJ"     ;          ! Choix du solver     
+    STRING SOLVER   := "PIJ"     ;          ! Choix du solver PIJ ou MOC
+    INTEGER AUTOP   := 1         ;          ! Choix de l'autoprotection  
 *---------------------------------------------------------------------------
 * Definition de la geometrie
 *---------------------------------------------------------------------------
     GeoCell  := GeoCellule :: <<SPLITXY>> ;
     ECHO "Geometrie OK" ;
-
     XSLib := MixFuelCell :: <<Library>> <<Enri>> <<ppmB>>
     <<FuelTemp>> <<ModTemp>> ;
     ECHO "Definition des mixtures OK" ;
-
 *---------------------------------------------------------------------------
 * Tracking Calcul Pij et Calcul Flux
 *---------------------------------------------------------------------------
     NXTTracking Lignes := NXT: GeoCell :: EDIT 0 LONG TISO 7 75.0  ;
+    * ImgGeo := PSP: NXTTracking :: EDIT 1 TYPE REGION ;
     *---
     *  Self-Shielding calculation
     *---
-    XSLib := SHI: XSLib NXTTracking Lignes :: ;
-
-    ImgGeo := PSP: NXTTracking :: EDIT 1 TYPE REGION ;
-    ECHO "Calcul Autop OK" ;
+    IF AUTOP 1 = THEN
+     XSLibAutop := USS: XSLib  NXTTracking Lignes :: EDIT 0 PASS 3 MAXST 100 ;
+     XSLib := DELETE: XSLib ;
+     XSLib := XSLibAutop ;
+     ECHO "Calcul Autop OK" ;
+    ENDIF ;    
 
     IF SOLVER "PIJ" =  THEN
      Systeme := ASM: XSLib NXTTracking Lignes :: EDIT 0 ;
      ECHO "Calcul Pij OK" ;
      Flx := FLU: Systeme XSLib NXTTracking :: TYPE K  ;
-*    Flx := FLU: Systeme XSLib NXTTracking :: TYPE  B B1 SIGS ;
+     * Flx := FLU: Systeme XSLib NXTTracking :: TYPE  B B1 SIGS ;
     ELSE
-      NXTTracking := MCCGT: NXTTracking Lignes GeoCell :: EDIT 0 ;
-      Systeme := ASM: XSLib NXTTracking Lignes :: EDIT 0 ARM ;
-      ECHO "Calcul MOC OK" ;
-      Flx := FLU: XSLib NXTTracking Systeme Lignes :: TYPE K ;
+     NXTTracking := MCCGT: NXTTracking Lignes GeoCell :: EDIT 0 ;
+     Systeme := ASM: XSLib NXTTracking Lignes :: EDIT 0 ARM ;
+     ECHO "Calcul MOC OK" ;
+     Flx := FLU: XSLib NXTTracking Systeme Lignes :: TYPE K ;
     ENDIF ;
     
     *---

@@ -41,9 +41,9 @@ INFO: ::  ENR: <<Enrich>> WGT%
           LIB:  DRAGON FIL: <<Library>>
           ISO: 3  U235 U238 O16
           CALC WGT% UO2 >>w_U5<<  >>w_U8<< >>w_O16<<
-	  LIB:  DRAGON FIL: <<Library>>
-	  ISO: 2    U235    U238
-	  GET MASS  >>m_U5<< >>m_U8<<  ;
+          LIB:  DRAGON FIL: <<Library>>
+          ISO: 2    U235    U238
+          GET MASS  >>m_U5<< >>m_U8<<  ;
 * Masses atomiques (par groupe de 3 au max)
 * Lecture des masses de l'H et de l'O
 REAL  m_H1H2O m_O16 m_B10 m_B11 ;
@@ -86,9 +86,10 @@ ECHO "w_H2O W_Bore "  w_H2O w_Bore ;
 ECHO "w_HH2O w_OH2O w_B10H2O w_B11H2O"  w_HH2O w_OH2O w_B10H2O w_B11H2O ;
 
 
-
 XSLib := LIB: ::
    EDIT 1
+   SUBG
+   MACR
    NMIX 6 CTRA APOL
    DEPL LIB: DRAGON FIL: <<Library>>
    MIXS LIB: DRAGON FIL: <<Library>>

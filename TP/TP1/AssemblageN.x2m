@@ -12,7 +12,7 @@
 
     LINKED_LIST GeoCell GeoAss GeoBis      ! Geometries considerees
                 NXTTracking                ! Tracking
-                XSLib                      ! XS par milieu
+                XSLib  XSLibAutop          ! XS par milieu
                 Pij Flx Edition ;          ! Pij, Flux et Edition
 
    SEQ_BINARY Lignes ;                     ! Binaire pour les segments d'integration
@@ -21,19 +21,16 @@
    SEQ_ASCII Fig3 :: FILE 'Fig3.ps' ;      ! Nom fichier figure
    SEQ_ASCII Edit :: FILE './edit' ;       ! Fichier de sortie pour Edition
 
-
-
    PROCEDURE GeoCellule Geometries         ! Fonction pour la construction des geometries
              MixFuelCell ;                 ! Fonction pour la definition des materiaux
 
-
-   MODULE GEO: PSP: END: NXT: ASM: FLU: DELETE:
-          SHI: EDI: ;                      ! GEO pour la construction de la geo
+   MODULE GEO: PSP: END: NXT: ASM: FLU: 
+          DELETE: USS: EDI: ;              ! GEO pour la construction de la geo
                                            ! PSP pour l'edition de figure
                                            ! NXT pour le tracking
                                            ! ASM pour le calcul des Pij
                                            ! FLU pour la resolution du transport
-                                           ! SHI pour l'autoprotection
+                                           ! USS pour l'autoprotection
                                            ! EDI pour l'edition
 
 *---------------------------------------------------------------------------
@@ -61,7 +58,9 @@
     NXTTracking Lignes := NXT: GeoAss :: EDIT 0 TISO 5 50.0 ;
     ECHO "Calcul Tracking OK" ;
 
-    XSLib := SHI: XSLib NXTTracking Lignes :: ; ! Autop sur la même géométrie
+    XSLibAutop := USS: XSLib NXTTracking Lignes :: EDIT 0 PASS 3 MAXST 10 ; ! Autop sur la même géométrie
+    XSLib := DELETE: XSLib ;
+    XSLib := XSLibAutop ;
     ECHO "Calcul Autop OK" ;
 
     Pij := ASM: XSLib NXTTracking Lignes :: EDIT 0 ;
