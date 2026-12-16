@@ -1,0 +1,102 @@
+*---------------------------------------------------------------------------
+*
+* Premier input DRAGON
+* 
+* Avec procedure "GeoCellule" et "MixFuelCell"
+*
+*---------------------------------------------------------------------------
+
+*---------------------------------------------------------------------------
+* Declaration des objets, des fichiers et des procedures
+*---------------------------------------------------------------------------
+
+   LINKED_LIST GeoCell                    ! Geometrie consideree
+                NXTTracking SYBILTrk      ! Tracking pour les lignes d'integration
+                XSLib XSLibUSS            ! XS et XS autoprotege 
+                Pij Flx                   ! Pij et Flux
+                Edition ;
+
+   SEQ_BINARY Lignes LignesMOC ;                    ! Binaire pour les segments d'integration
+   SEQ_ASCII ImgGeo :: FILE 'Fig1.ps' ;
+   SEQ_ASCII ImgGeo2 :: FILE 'Fig2.ps' ;   ! Nom fichiers figure
+   SEQ_ASCII Edit :: FILE './FluxSansB2' ;   ! Nom fichiers figure
+   SEQ_ASCII Edit2 :: FILE './FluxAvB2' ;   ! Nom fichiers figure
+  
+   PROCEDURE GeoCellule                    ! Fonction pour la construction de la cellule
+             MixFuelCell 
+             MixFuelSHI ;                  ! Fonction pour la definition des materiaux
+
+
+   MODULE GEO: PSP: END: NXT: ASM: FLU: DELETE: USS: SHI: TONE: 
+          SYBILT:  EDI: ;                  ! GEO pour la construction de la geo
+	                                   ! PSP pour l'edition de figure
+					   ! NXT pour le tracking
+					   ! ASM pour le calcul des Pij
+					   ! FLU pour la resolution du transport
+					   ! USS pour l'autoprotection
+					   ! SYBILT pour le tracking de l'autop
+
+*---------------------------------------------------------------------------
+* Definition des variables
+*---------------------------------------------------------------------------
+    STRING Library := "L99Jef40" ;         ! Pour les donnees nucleaire
+    REAL Enri      := 3.25E-2    ;
+    REAL ppmB      := 0.0        ;
+
+*---------------------------------------------------------------------------
+* Definition de la geometrie
+*---------------------------------------------------------------------------
+    GeoCell  := GeoCellule :: ;
+    ECHO "Geometrie OK" ; 
+
+    XSLib := MixFuelCell :: <<Library>> <<Enri>> <<ppmB>>  ;
+    ECHO "Definition des mixtures OK" ;
+
+*---------------------------------------------------------------------------
+* Tracking Calcul Pij et Calcul Flux 
+*---------------------------------------------------------------------------
+    NXTTracking Lignes := NXT: GeoCell :: EDIT 0 
+    	                                  LONG
+                                          TISO 7 75.0  ;
+		
+    SYBILTrk := SYBILT: GeoCell :: EDIT 0 DP01 MAXR 500 MAXZ 1000000 ;
+
+    * ------
+    * Autoprotection methode des sous-groupes
+    * ------ 
+    
+    XSLibUSS := USS: XSLib SYBILTrk Lignes :: ;
+    ECHO "Calcul Autop OK" ;
+    
+    * ------
+    * Calcul avec Buckling
+    * ------
+    Pij := ASM: XSLibUSS NXTTracking Lignes :: EDIT 0 ;  
+    Flx := FLU: Pij XSLibUSS NXTTracking :: TYPE K ; 
+    
+    Edition := EDI: Flx XSLibUSS NXTTracking :: EDIT 5
+                                                MERG COMP COND 20.0E6 SAVE ;
+    Edition := DELETE: Edition ;
+    Edition := EDI: Flx XSLibUSS NXTTracking :: EDIT 0
+                                              MERG COMP COND NONE SAVE ;
+    Edit := Edition ;
+    Flx Edition := DELETE: Flx Edition ;
+    
+    * ------
+    * Calcul methode Pij
+    * ------  
+    Flx := FLU: Pij XSLibUSS NXTTracking :: TYPE B B1 SIGS ; 
+    
+    Edition := EDI: Flx XSLibUSS NXTTracking :: EDIT 5
+                                                MERG COMP COND 20.0E6 SAVE ;
+    Edition := DELETE: Edition ;
+    Edition := EDI: Flx XSLibUSS NXTTracking :: EDIT 0
+                                              MERG COMP COND NONE SAVE ;
+    Edit2 := Edition ;
+    
+    Pij := DELETE: Pij ;
+    SYBILTrk := DELETE: SYBILTrk ; 
+    Lignes := DELETE: Lignes ;
+    
+ECHO "terminee" ; 
+END: ;

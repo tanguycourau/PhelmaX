@@ -1,0 +1,62 @@
+******************************************************************
+*                                                                *
+* Procedure :  ReloadCore.c2m                                    *
+* Purpose   :  Refueling and shuffling of fuel assemblies        *
+* Author(s) :  M. Paradis (2021)                                 *
+*                                                                *
+* Fmap := ReloadCore Fmap :: <<ppmB>>    <<Cycle>>               *
+*   <<OldCycle>> ;                                               *
+*                                                                *
+******************************************************************
+
+PARAMETER  Fmap :: 
+::: LINKED_LIST Fmap ; ;
+
+*----
+*  Modules and linked_lists
+*----
+MODULE     SIM: END: ;
+
+*----
+*  Set calculation options
+*----
+REAL ppmB ;
+:: >>ppmB<<  ;
+STRING Cycle ;
+:: >>Cycle<<  ;
+STRING OldCycle ;
+:: >>OldCycle<<  ;
+
+ECHO "DEBUG : CYCLE = " Cycle ;
+ECHO "DEBUG : OldCYCLE = " OldCycle ;
+*----
+*  calculation
+*----
+  Fmap := SIM: Fmap ::
+   EDIT 0
+   CYCLE <<Cycle>> FROM <<OldCycle>>
+  MAP
+     A   B   C   D   E   F   G   H   I   J   K   L   M   N   O
+01   |   |   |   |   |   |  E04 H06 K04  |   |   |   |   |   |  
+02   |   |   |   |  NEW NEW NEW H07 NEW NEW NEW  |   |   |   |  
+03   |   |   |  F03 NEW F07 G05 NEW I05 J07 NEW J03  |   |   |  
+04   |   |  C06 NEW G04 F02 B07 H02 N07 J02 I04 NEW M06  |   |  
+05   |  NEW NEW D07 D06 B05 E06 H03 K06 N05 L06 L07 NEW NEW  |  
+06   |  NEW G06 B06 E02 E05 E03 H05 K03 K05 K02 N06 I06 NEW  |  
+07  D05 NEW E07 G02 F05 C05 F04 D04 J04 M05 J05 I02 K07 NEW L05 
+08  F08 G08 NEW B08 C08 E08 D12 G07 L04 K08 M08 N08 NEW I08 J08 
+09  D11 NEW E09 G14 F11 C11 F12 L12 J12 M11 J11 I14 K09 NEW L11 
+10   |  NEW G10 B10 E14 E11 E13 H11 K13 K11 K14 N10 I10 NEW  |  
+11   |  NEW NEW D09 D10 B11 E10 H13 K10 N11 L10 L09 NEW NEW  |  
+12   |   |  C10 NEW G12 F14 B09 H14 N09 J14 I12 NEW M10  |   |  
+13   |   |   |  F13 NEW F09 G11 NEW I11 J09 NEW J13  |   |   |  
+14   |   |   |   |  NEW NEW NEW H09 NEW NEW NEW  |   |   |   |  
+15   |   |   |   |   |   |  E12 H10 K12  |   |   |   |   |   |  
+
+ ENDCYCLE
+
+ SET-PARAM 'ppmB'      <<ppmB>>
+  ;
+
+END: ;
+QUIT "LIST" .

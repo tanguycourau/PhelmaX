@@ -1,0 +1,193 @@
+*---------------------------------------------------------------------------
+*
+* Premier calcul de coeur UOX en evolution avec suivi de bore
+* On suit un cycle d'irradiation pour sortir les BU a l'arret des reacteurs 
+* Isotherme
+* 100% UOX
+*
+* Ici l'objectif est de calculer la Lnat a partir d'une situation initiale 
+* connue. L'algo est base sur l'hypothese d'une evolution lineaire de la 
+* reactivite en fonction du temps a partir de 50 JEPP. 
+*
+*---------------------------------------------------------------------------
+
+
+*---------------------------------------------------------------------------
+* Declaration des objets, des fichiers et des procedures
+*---------------------------------------------------------------------------
+
+    LINKED_LIST GeoCalc GeoRef 
+                Track Fmap
+                McpoFuelMac McpoRefl
+                MacroRefl
+                Flux
+                STORE
+                Power 
+                ; 
+
+    MODULE   TRIVAT: CRE: DELETE: END: 
+             MACINI: FLUD: TRIVAA: GREP: MSTR: FLPOW: SIM: ; 
+
+    PROCEDURE GeoCore GeoFuelMap InitFuelMap FindppmB ;
+    
+*---------------------------------------------------------------------------
+* Options des calculs
+*---------------------------------------------------------------------------
+    STRING GeoType  := "UOX" ;          ! A transformer en "HYB" pour coeur UOX/MOX                 
+    REAL   BUCoeur := 35000. ;          ! BU Total du coeur en MWj/t  
+    REAL ppmB := 2250.0 ;
+    REAL ppmBCrit ;
+    REAL Keff ;
+
+    REAL Delt := 2.5 ;                  ! Delta temps initial pou calcul d'evolution
+    REAL Timec := 280.0 ;               ! Temps total d'evolution en JEPP
+    REAL Time := 0.0 ;                  ! Temps courant
+   
+    INTEGER increment := 1 ; 
+    STRING Cycle := "C0" ;  
+   
+*---------------------------------------------------------------------------
+* Geometries 
+* GeoRef : Geometrie de reference
+* GeoCalc : Geometrie de calcul 
+*---------------------------------------------------------------------------
+    INTEGER Splitx Splitz   ; 
+    REAL LPitch Lame := 1.25984 0.25 ; 
+    INTEGER iPavX := 17 ;  
+    REAL    dx   := iPavX I_TO_R LPitch * 2.0 Lame * + ; 
+    INTEGER MaxR ; 
+ 
+    EVALUATE Splitx Splitz := 1 1  ;                     
+    EVALUATE MaxR := iPavX iPavX * 19 * Splitx * Splitx * Splitz * ; 
+ 
+    GeoRef GeoCalc := GeoCore :: <<Splitx>> <<Splitz>> <<MaxR>> <<dx>>  
+                                 <<GeoType>> ; 
+     
+    Track := TRIVAT: GeoRef :: MAXR <<MaxR>> MCFD 2 ; 
+    GeoRef := DELETE: GeoRef ;  
+    Fmap GeoCalc := GeoFuelMap GeoCalc :: <<Splitx>> <<Splitz>> 
+                                         <<dx>> <<GeoType>> ;
+                                         
+*---------------------------------------------------------------------------
+* Chargement des tables multiparametrees 
+*---------------------------------------------------------------------------
+    XSM_FILE   CPOREFL :: FILE 'CPOREFL.xsm' ;      ! CPO reflecteur
+    McpoRefl := CPOREFL ; 
+                                   
+    MacroRefl := CRE: McpoRefl :: EDIT 0 NMIX 2  
+                                  READ COMPO McpoRefl  
+                                  MIX  1 'MIXREFL    1'  
+                                  ENDMIX ;
+    
+    SEQ_BINARY CPOFuelMac :: FILE 'MCPOUOX.bin' ;  ! Section Tabulee en BU&Bore uniquement
+    McpoFuelMac := CPOFuelMac ;  
+    
+    Fmap := InitFuelMap Fmap :: <<BUCoeur>> <<ppmB>> <<Cycle>> ;  
+   
+*---------------------------------------------------------------------------
+* Calcul de la Cb @T=0 
+*---------------------------------------------------------------------------
+    
+    Fmap GeoCalc McpoFuelMac MacroRefl Track Flux := 
+           FindppmB Fmap GeoCalc McpoFuelMac MacroRefl Track ::
+	   <<ppmB>> >>ppmBCrit<< >>Keff<< ;
+    
+    
+    STORE := MSTR: ::  
+             PUT 1 <<increment>> 1 "TIMESTEP"  <<Time>>  
+             PUT 1 <<increment>> 1 "Cb"  <<ppmBCrit>> 
+             PUT 1 <<increment>> 1 "K-EFFECTIVE" <<Keff>> ;
+
+    
+*---------------------------------------------------------------------------
+* Evolution   
+  *----  
+  *  N steps loop from the beginning  
+  *  by 2.5     days from  0        to  10            days (5)  
+  *  by 90.0    days from  10       to  100           days (1)  
+  *  by 100.0   days from  100      to  100,200       days (1,2)  
+  *  by X       days from  100,200  to  Cycle_Length  days (1)  
+  *----   
+*---------------------------------------------------------------------------
+  
+    Power := FLPOW: Fmap Flux Track GeoCalc ::            ! Calcul des puissances locales en fonction du flux
+             EDIT 1 PTOT 2700.0 ;
+  
+    REAL Cb_ti Cb_tj dCb_dT ;
+    REAL Cb_Pred ; 
+    
+    WHILE ppmBCrit 10.0 > DO 
+        
+	ECHO "Delta T = " Delt ;
+	
+        EVALUATE Time := Time Delt + ;                    ! Ajustement des variables de la boucle
+        EVALUATE increment := increment 1 + ;  
+	
+        EVALUATE Cb_ti := ppmBCrit ;
+     
+        Fmap := SIM: Fmap Power ::                        ! Calcul d'evolution jusqu'au pas de temps Delt
+               EDIT 0 CYCLE <<Cycle>> 
+               TIME <<Delt>> DAY 
+               ENDCYCLE ; 
+        
+        Flux Power := DELETE: Flux Power ;
+	 
+        Fmap GeoCalc McpoFuelMac MacroRefl Track Flux := 
+           FindppmB Fmap GeoCalc McpoFuelMac MacroRefl Track ::
+	   <<ppmB>> >>ppmBCrit<< >>Keff<< ;
+	
+        STORE := MSTR: STORE ::                            ! Stockage du keff et du temps a l'instant Time
+                 PUT 1 <<increment>> 1 "TIMESTEP"  <<Time>>  
+                 PUT 1 <<increment>> 1 "Cb"  <<ppmBCrit>> 
+                 PUT 1 <<increment>> 1 "K-EFFECTIVE" <<Keff>> ;
+        
+	EVALUATE Cb_tj := ppmBCrit ;
+	EVALUATE dCb_dT := Cb_tj Cb_ti - Delt / ;
+        
+        Power := FLPOW: Fmap Flux Track GeoCalc ::         ! Calcul de la puissance par maille
+                 EDIT 0 PTOT 2700.0 ; 
+    
+        IF Time 10.0 = THEN                                ! Boucle sur le temps : on met a jour Delt 
+            EVALUATE Delt := 90.0 ;                        ! qui represente l'increment de temps
+        ELSEIF Time 100.0 = THEN
+            EVALUATE Delt := 100.0 ; 
+        ELSEIF Time 200.0 = THEN 
+            IF Timec 300. < THEN 
+                EVALUATE Delt := Timec 200.0 - ; 
+            ELSE 
+                EVALUATE Delt := 100.0 ; 
+            ENDIF ;
+        ELSEIF Time 300.0 = THEN
+            EVALUATE Delt := Timec 300.0 - ; 
+        ENDIF ;
+        
+        IF Time 50.0 > THEN
+            EVALUATE Cb_Pred := dCb_dT Delt * ppmBCrit + ;
+	    ECHO "dCb/dT =" dCb_dT ;
+	    ECHO "Cb Pred = " Cb_Pred ; 
+            IF Cb_Pred 50.0 < THEN
+                EVALUATE Delt := 9.0 ppmBCrit - dCb_dT / ; 
+            ENDIF ;
+        ENDIF ; 
+	
+    ENDWHILE ; 
+    
+    ECHO "First cycle terminated" ; 
+    Flux Power := DELETE: Flux Power ; 
+        
+
+   GeoCalc Track McpoRefl MacroRefl McpoFuelMac  
+   := DELETE: GeoCalc Track McpoRefl MacroRefl McpoFuelMac ;  ! Nettoyage
+   
+*---------------------------------------------------------------------------
+* Sauvegarde des resultats de calcul
+*---------------------------------------------------------------------------
+
+    SEQ_ASCII stored :: FILE './stored.txt' ;  ! Definition du fichier pour la Sauvegarde des Keff
+    stored := STORE ; 
+
+    SEQ_ASCII BU :: FILE './BU.txt' ;          ! Definition du fichier pour la Sauvegarde des BU par assemblage
+    BU := Fmap ;
+    
+END: ; 
+QUIT "LIST" . 

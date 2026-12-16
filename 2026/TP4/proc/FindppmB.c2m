@@ -1,0 +1,145 @@
+*********************************************************************
+*                                                                   *
+* Procedure :  FindppmB.c2m                                         *
+* Purpose   :  Iterative determination of ppmB                      *
+* Author(s) :  M. Guillet (2018)                                    *
+* Modified  :  M. Paradis (2021)                                    *
+* Modified  :  X. Doligez(2026) for PHELMA Lectures                 *
+*                                                                   *
+* Fmap GeoCalc McpoUOXMac MacroRefl Track Flux :=                   *
+*   FindppmB Fmap GeoCalc McpoUOXMac MacroRefl Track ::             *
+*  <<ppmBi>>   >>ppmB<<   >>Keff<<  ;                               *
+*                                                                   *
+*    ATTENTION : NE FONCTIONNE QUE POUR UN COEUR UOX                *
+*********************************************************************
+
+PARAMETER       Fmap GeoCalc McpoFuelMac MacroRefl 
+                Track Flux ::
+::: LINKED_LIST Fmap GeoCalc McpoFuelMac MacroRefl 
+                Track Flux ; ;
+
+*----
+*  Set calculation options
+*----
+REAL ppmBi ;
+:: >>ppmBi<< ;
+
+STRING GeoType := "UOX" ;
+
+*----
+*  Modules and linked_lists
+*----
+MODULE FIND0: END: DELETE: MACINI: TRIVAA: FLUD: GREP: ;
+LINKED_LIST System MacroFuel Macrotot FluxppmB L0
+            System2 MacroFuel2 Macrotot2 FluxppmB2 ;
+PROCEDURE SetMacroFuel ;
+
+*----
+*  Initiate calculation
+*----
+INTEGER Iter ;
+LOGICAL CONV ;
+REAL Keff Keffi Y1 YNEW ;
+REAL ppmB ppmB1 ;
+
+EVALUATE ppmB1 := 0.0 ;
+EVALUATE CONV := $False_L ;
+EVALUATE Iter := 1 ;
+
+*----
+* Calculate Keff (ppmB=0)
+*----
+MacroFuel := SetMacroFuel McpoFuelMac Fmap :: 
+ <<ppmB1>> ;
+
+Macrotot GeoCalc := MACINI: GeoCalc MacroRefl MacroFuel ;
+
+System := TRIVAA: Macrotot Track ;
+
+FluxppmB := FLUD: System Track ::
+    EDIT 0 ADI 1 EXTE 75 ;
+
+GREP: FluxppmB :: GETVAL 'K-EFFECTIVE' 1 >>Keff<< ;
+
+ECHO "Keff (ppmB=0) =" Keff ;
+
+*----
+* Calculate Keff(i) for ppmB(i) = ppmB(i-1)
+*----
+
+MacroFuel2 := SetMacroFuel McpoFuelMac Fmap :: 
+  <<ppmBi>> ;
+
+Macrotot2 GeoCalc := MACINI: GeoCalc MacroRefl MacroFuel2 ;
+
+System2 := TRIVAA: Macrotot2 Track ;
+
+FluxppmB2 := FLUD: System2 Track ::
+    EDIT 0 ADI 1 EXTE 75 ;
+
+GREP: FluxppmB2 :: GETVAL 'K-EFFECTIVE' 1 >>Keffi<< ;
+
+EVALUATE YNEW := 1. Keffi - ;
+EVALUATE Y1  := 1. Keff - ;
+
+ECHO "Y1 =" Y1 ;
+ECHO "YNEW =" YNEW ;
+
+MacroFuel2 Macrotot2 System2 FluxppmB2 := DELETE: 
+  MacroFuel2 Macrotot2 System2 FluxppmB2 ;
+
+IF Y1 0. > THEN
+  EVALUATE ppmB := ppmB1 ;
+ELSEIF YNEW 0. < THEN
+  EVALUATE ppmB := ppmBi ;
+ELSE 
+  REPEAT 
+    IF Iter 1 = THEN
+      L0 := FIND0: :: ITMAX 25 TOL 1.E-2 
+                    POINT X <<ppmB1>> Y <<Y1>>
+                    POINT X <<ppmBi>> Y <<YNEW>>
+                    >>CONV<< >>ppmB<< ;
+    ELSE 
+      MacroFuel := SetMacroFuel McpoFuelMac Fmap :: 
+        <<ppmB>> ;
+     
+      Macrotot GeoCalc := MACINI: GeoCalc MacroRefl MacroFuel ;
+       
+      System := TRIVAA: Macrotot Track ;
+  
+      FluxppmB := FLUD: System Track ::
+      EDIT 0 ADI 1 EXTE 75 ;
+      
+      GREP: FluxppmB :: GETVAL 'K-EFFECTIVE' 1 >>Keff<< ;
+  
+      EVALUATE YNEW  := 1. Keff - ;
+  
+      L0 := FIND0: L0 :: Y <<YNEW>>
+                       >>CONV<< >>ppmB<< ;
+  
+    ENDIF ;
+ 
+    IF CONV NOT THEN
+      MacroFuel Macrotot System FluxppmB := DELETE: 
+        MacroFuel Macrotot System FluxppmB ;
+    ENDIF ;
+  
+    EVALUATE Iter := Iter 1 + ;
+  UNTIL CONV ;
+
+ 
+  L0 := DELETE: L0 ;
+   
+ENDIF ;
+
+
+Flux := FluxppmB ;
+FluxppmB Macrotot MacroFuel System := DELETE: 
+FluxppmB Macrotot MacroFuel System ;
+
+ECHO "ppmB =" ppmB ; 
+
+:: <<ppmB>> <<Keff>> ;
+
+END: ;
+QUIT "LIST" .

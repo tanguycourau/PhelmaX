@@ -1,0 +1,80 @@
+*---------------------------------------------------------------------------
+*
+* Premier input DRAGON
+* 
+* Avec procedure "GeoCellule" et "MixFuelCell"
+*
+*---------------------------------------------------------------------------
+
+*---------------------------------------------------------------------------
+* Declaration des objets, des fichiers et des procedures
+*---------------------------------------------------------------------------
+
+   LINKED_LIST GeoCell                     ! Geometrie consideree
+                NXTTracking SYBILTrk       ! Tracking pour les lignes d'integration
+		XSLib XSLibAutop           ! XS par milieu avant et apres autop
+	        Pij Flx ;                  ! Pij et Flux 
+		 
+   SEQ_BINARY Lignes  ;                    ! Binaire pour les segments d'integration
+   SEQ_ASCII ImgGeo :: FILE 'Fig1.ps' ;
+   SEQ_ASCII ImgGeo2 :: FILE 'Fig2.ps' ;   ! Nom fichiers figure
+  
+   PROCEDURE GeoCell1Zone                    ! Fonction pour la construction de la cellule
+             MixFuel1Zone ;                 ! Fonction pour la definition des materiaux
+
+
+   MODULE GEO: PSP: END: NXT: ASM: FLU: DELETE: USS: 
+          SYBILT:       ;                  ! GEO pour la construction de la geo
+	                                   ! PSP pour l'edition de figure
+					   ! NXT pour le tracking
+					   ! ASM pour le calcul des Pij
+					   ! FLU pour la resolution du transport
+					   ! USS pour l'autoprotection
+					   ! SYBILT pour le tracking de l'autop
+			
+*---------------------------------------------------------------------------
+* Definition des variables
+*---------------------------------------------------------------------------
+    * Pour des donnees SHEM281
+    * STRING Library := "endfb7r1_281" ;         ! Pour les donnees nucleaire
+    * Pour des donnees a 69 groupes
+    STRING Library := "L99j3p1" ;
+    
+    REAL Enri      := 3.25E-2    ;
+    REAL ppmB      := 1200.0        ;
+
+
+*---------------------------------------------------------------------------
+* Definition de la geometrie
+*---------------------------------------------------------------------------
+    GeoCell  := GeoCell1Zone :: ;
+    ECHO "Geometrie OK" ; 
+
+    XSLib := MixFuel1Zone :: <<Library>> <<Enri>> <<ppmB>>  ;
+    ECHO "Definition des mixtures OK" ;
+
+*---------------------------------------------------------------------------
+* Tracking Calcul Pij et Calcul Flux 
+*---------------------------------------------------------------------------
+    NXTTracking Lignes := NXT: GeoCell :: EDIT 0 
+    	                                  LONG
+                                          TISO 7 75.0  ;
+    SYBILTrk := SYBILT: GeoCell :: EDIT 0 DP01 MAXR 500 MAXZ 1000000 ; 
+    ECHO "Calcul Tracking OK" ; 
+
+    * ImgGeo2 := PSP: NXTTracking :: EDIT 1
+    *                              TYPE MIXTURE ;
+					  
+    XSLibAutop := USS: XSLib SYBILTrk :: EDIT 0 PASS 3 MAXST 100 ; 
+    ECHO "Calcul Autop OK" ;
+
+    Pij := ASM: XSLibAutop NXTTracking Lignes :: EDIT 0 ; 
+    ECHO "Calcul Pij OK" ; 
+    Flx := FLU: Pij XSLibAutop NXTTracking :: TYPE B B1 SIGS ; 
+    
+    Pij := DELETE: Pij ;
+    SYBILTrk := DELETE: SYBILTrk ; 
+    Lignes := DELETE: Lignes ;
+    
+ECHO "terminee" ; 
+END: ;
