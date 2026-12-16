@@ -1,0 +1,1918 @@
+ECHO "$Flux calculation - Time, Tfuel, Dmod, CB " Tend TFuel Dmod ppmB ;                                                   0134
+ VERSION dragon 5  Version 5.0.12 ($Revision: 3956 $)                  $Date: 2025-09-05 09:32:25 -0400 (Fri, 05 Sep 2025) $           
+        K-INFINITE =  1.333327
+        K-INFINITE =  1.334028
+        K-INFINITE =  1.334027
+        K-INFINITE =  1.334027
+>|$Flux calculation - Time, Tfuel, Dmod, CB   2.500000e+00  3.000000e+02  7.000000e-01  0.000000e+00                      |>0134
+        K-INFINITE =  1.288654
+        K-INFINITE =  1.288746
+        K-INFINITE =  1.288746
+>|$Flux calculation - Time, Tfuel, Dmod, CB   5.000000e+00  3.000000e+02  7.000000e-01  0.000000e+00                      |>0134
+        K-INFINITE =  1.284706
+        K-INFINITE =  1.284856
+        K-INFINITE =  1.284856
+>|$Flux calculation - Time, Tfuel, Dmod, CB   1.000000e+01  3.000000e+02  7.000000e-01  0.000000e+00                      |>0134
+        K-INFINITE =  1.280107
+        K-INFINITE =  1.280255
+        K-INFINITE =  1.280255
+>|$Flux calculation - Time, Tfuel, Dmod, CB   2.000000e+01  3.000000e+02  7.000000e-01  0.000000e+00                      |>0134
+        K-INFINITE =  1.273911
+        K-INFINITE =  1.274057
+        K-INFINITE =  1.274057
+>|$Flux calculation - Time, Tfuel, Dmod, CB   3.000000e+01  3.000000e+02  7.000000e-01  0.000000e+00                      |>0134
+        K-INFINITE =  1.269383
+        K-INFINITE =  1.269531
+        K-INFINITE =  1.269531
+>|$Flux calculation - Time, Tfuel, Dmod, CB   4.000000e+01  3.000000e+02  7.000000e-01  0.000000e+00                      |>0134
+        K-INFINITE =  1.265018
+        K-INFINITE =  1.265166
+        K-INFINITE =  1.265165
+>|$Flux calculation - Time, Tfuel, Dmod, CB   5.000000e+01  3.000000e+02  7.000000e-01  0.000000e+00                      |>0134
+        K-INFINITE =  1.260502
+        K-INFINITE =  1.260648
+        K-INFINITE =  1.260648
+>|$Flux calculation - Time, Tfuel, Dmod, CB   1.000000e+02  3.000000e+02  7.000000e-01  0.000000e+00                      |>0134
+        K-INFINITE =  1.236371
+        K-INFINITE =  1.236492
+        K-INFINITE =  1.236493
+>|$Flux calculation - Time, Tfuel, Dmod, CB   1.500000e+02  3.000000e+02  7.000000e-01  0.000000e+00                      |>0134
+        K-INFINITE =  1.212081
+        K-INFINITE =  1.212193
+        K-INFINITE =  1.212193
+>|$Flux calculation - Time, Tfuel, Dmod, CB   2.000000e+02  3.000000e+02  7.000000e-01  0.000000e+00                      |>0134
+        K-INFINITE =  1.188915
+        K-INFINITE =  1.189019
+        K-INFINITE =  1.189019
+>|$Flux calculation - Time, Tfuel, Dmod, CB   2.500000e+02  3.000000e+02  7.000000e-01  0.000000e+00                      |>0134
+        K-INFINITE =  1.167136
+        K-INFINITE =  1.167232
+        K-INFINITE =  1.167232
+>|$Flux calculation - Time, Tfuel, Dmod, CB   3.000000e+02  3.000000e+02  7.000000e-01  0.000000e+00                      |>0134
+        K-INFINITE =  1.146679
+        K-INFINITE =  1.146765
+        K-INFINITE =  1.146765
+>|$Flux calculation - Time, Tfuel, Dmod, CB   4.000000e+02  3.000000e+02  7.000000e-01  0.000000e+00                      |>0134
+        K-INFINITE =  1.108959
+        K-INFINITE =  1.108996
+        K-INFINITE =  1.108997
+>|$Flux calculation - Time, Tfuel, Dmod, CB   5.000000e+02  3.000000e+02  7.000000e-01  0.000000e+00                      |>0134
+        K-INFINITE =  1.074597
+        K-INFINITE =  1.074614
+        K-INFINITE =  1.074614
+>|$Flux calculation - Time, Tfuel, Dmod, CB   6.000000e+02  3.000000e+02  7.000000e-01  0.000000e+00                      |>0134
+        K-INFINITE =  1.042864
+        K-INFINITE =  1.042858
+        K-INFINITE =  1.042858
+>|$Flux calculation - Time, Tfuel, Dmod, CB   7.000000e+02  3.000000e+02  7.000000e-01  0.000000e+00                      |>0134
+        K-INFINITE =  1.013247
+        K-INFINITE =  1.013216
+        K-INFINITE =  1.013216
+>|$Flux calculation - Time, Tfuel, Dmod, CB   8.500000e+02  3.000000e+02  7.000000e-01  0.000000e+00                      |>0134
+        K-INFINITE =  0.972116
+        K-INFINITE =  0.972027
+        K-INFINITE =  0.972027
+>|$Flux calculation - Time, Tfuel, Dmod, CB   1.000000e+03  3.000000e+02  7.000000e-01  0.000000e+00                      |>0134
+        K-INFINITE =  0.934878
+        K-INFINITE =  0.934755
+        K-INFINITE =  0.934754
+>|$Flux calculation - Time, Tfuel, Dmod, CB   1.150000e+03  3.000000e+02  7.000000e-01  0.000000e+00                      |>0134
+        K-INFINITE =  0.901607
+        K-INFINITE =  0.901451
+        K-INFINITE =  0.901450
+>|$Flux calculation - Time, Tfuel, Dmod, CB   1.300000e+03  3.000000e+02  7.000000e-01  0.000000e+00                      |>0134
+        K-INFINITE =  0.872335
+        K-INFINITE =  0.872145
+        K-INFINITE =  0.872145
+>|$Flux calculation - Time, Tfuel, Dmod, CB   1.450000e+03  3.000000e+02  7.000000e-01  0.000000e+00                      |>0134
+        K-INFINITE =  0.847042
+        K-INFINITE =  0.846825
+        K-INFINITE =  0.846824
+>|$Flux calculation - Time, Tfuel, Dmod, CB   1.600000e+03  3.000000e+02  7.000000e-01  0.000000e+00                      |>0134
+        K-INFINITE =  0.825599
+        K-INFINITE =  0.825357
+        K-INFINITE =  0.825355
+>|$Flux calculation - Time, Tfuel, Dmod, CB   1.800000e+03  3.000000e+02  7.000000e-01  0.000000e+00                      |>0134
+        K-INFINITE =  0.802391
+        K-INFINITE =  0.802113
+        K-INFINITE =  0.802112
+>|$Flux calculation - Time, Tfuel, Dmod, CB   2.000000e+03  3.000000e+02  7.000000e-01  0.000000e+00                      |>0134
+        K-INFINITE =  0.784553
+        K-INFINITE =  0.784255
+        K-INFINITE =  0.784253
+>|$Flux calculation - Time, Tfuel, Dmod, CB   2.200000e+03  3.000000e+02  7.000000e-01  0.000000e+00                      |>0134
+        K-INFINITE =  0.771090
+        K-INFINITE =  0.770776
+        K-INFINITE =  0.770774
+        K-INFINITE =  1.306263
+        K-INFINITE =  1.306935
+        K-INFINITE =  1.306935
+>|$Flux calculation - Time, Tfuel, Dmod, CB   2.500000e+00  9.000000e+02  7.000000e-01  0.000000e+00                      |>0134
+        K-INFINITE =  1.262716
+        K-INFINITE =  1.262807
+        K-INFINITE =  1.262807
+>|$Flux calculation - Time, Tfuel, Dmod, CB   5.000000e+00  9.000000e+02  7.000000e-01  0.000000e+00                      |>0134
+        K-INFINITE =  1.258876
+        K-INFINITE =  1.259027
+        K-INFINITE =  1.259026
+>|$Flux calculation - Time, Tfuel, Dmod, CB   1.000000e+01  9.000000e+02  7.000000e-01  0.000000e+00                      |>0134
+        K-INFINITE =  1.254435
+        K-INFINITE =  1.254583
+        K-INFINITE =  1.254583
+>|$Flux calculation - Time, Tfuel, Dmod, CB   2.000000e+01  9.000000e+02  7.000000e-01  0.000000e+00                      |>0134
+        K-INFINITE =  1.248469
+        K-INFINITE =  1.248615
+        K-INFINITE =  1.248615
+>|$Flux calculation - Time, Tfuel, Dmod, CB   3.000000e+01  9.000000e+02  7.000000e-01  0.000000e+00                      |>0134
+        K-INFINITE =  1.244104
+        K-INFINITE =  1.244251
+        K-INFINITE =  1.244251
+>|$Flux calculation - Time, Tfuel, Dmod, CB   4.000000e+01  9.000000e+02  7.000000e-01  0.000000e+00                      |>0134
+        K-INFINITE =  1.239877
+        K-INFINITE =  1.240025
+        K-INFINITE =  1.240024
+>|$Flux calculation - Time, Tfuel, Dmod, CB   5.000000e+01  9.000000e+02  7.000000e-01  0.000000e+00                      |>0134
+        K-INFINITE =  1.235487
+        K-INFINITE =  1.235632
+        K-INFINITE =  1.235633
+>|$Flux calculation - Time, Tfuel, Dmod, CB   1.000000e+02  9.000000e+02  7.000000e-01  0.000000e+00                      |>0134
+        K-INFINITE =  1.211846
+        K-INFINITE =  1.211965
+        K-INFINITE =  1.211965
+>|$Flux calculation - Time, Tfuel, Dmod, CB   1.500000e+02  9.000000e+02  7.000000e-01  0.000000e+00                      |>0134
+        K-INFINITE =  1.187998
+        K-INFINITE =  1.188106
+        K-INFINITE =  1.188106
+>|$Flux calculation - Time, Tfuel, Dmod, CB   2.000000e+02  9.000000e+02  7.000000e-01  0.000000e+00                      |>0134
+        K-INFINITE =  1.165361
+        K-INFINITE =  1.165459
+        K-INFINITE =  1.165459
+>|$Flux calculation - Time, Tfuel, Dmod, CB   2.500000e+02  9.000000e+02  7.000000e-01  0.000000e+00                      |>0134
+        K-INFINITE =  1.144255
+        K-INFINITE =  1.144343
+        K-INFINITE =  1.144343
+>|$Flux calculation - Time, Tfuel, Dmod, CB   3.000000e+02  9.000000e+02  7.000000e-01  0.000000e+00                      |>0134
+        K-INFINITE =  1.124623
+        K-INFINITE =  1.124701
+        K-INFINITE =  1.124701
+>|$Flux calculation - Time, Tfuel, Dmod, CB   4.000000e+02  9.000000e+02  7.000000e-01  0.000000e+00                      |>0134
+        K-INFINITE =  1.088982
+        K-INFINITE =  1.089011
+        K-INFINITE =  1.089011
+>|$Flux calculation - Time, Tfuel, Dmod, CB   5.000000e+02  9.000000e+02  7.000000e-01  0.000000e+00                      |>0134
+        K-INFINITE =  1.057097
+        K-INFINITE =  1.057105
+        K-INFINITE =  1.057105
+>|$Flux calculation - Time, Tfuel, Dmod, CB   6.000000e+02  9.000000e+02  7.000000e-01  0.000000e+00                      |>0134
+        K-INFINITE =  1.028087
+        K-INFINITE =  1.028072
+        K-INFINITE =  1.028072
+>|$Flux calculation - Time, Tfuel, Dmod, CB   7.000000e+02  9.000000e+02  7.000000e-01  0.000000e+00                      |>0134
+        K-INFINITE =  1.001340
+        K-INFINITE =  1.001302
+        K-INFINITE =  1.001301
+>|$Flux calculation - Time, Tfuel, Dmod, CB   8.500000e+02  9.000000e+02  7.000000e-01  0.000000e+00                      |>0134
+        K-INFINITE =  0.964618
+        K-INFINITE =  0.964525
+        K-INFINITE =  0.964525
+>|$Flux calculation - Time, Tfuel, Dmod, CB   1.000000e+03  9.000000e+02  7.000000e-01  0.000000e+00                      |>0134
+        K-INFINITE =  0.931661
+        K-INFINITE =  0.931535
+        K-INFINITE =  0.931534
+>|$Flux calculation - Time, Tfuel, Dmod, CB   1.150000e+03  9.000000e+02  7.000000e-01  0.000000e+00                      |>0134
+        K-INFINITE =  0.902313
+        K-INFINITE =  0.902156
+        K-INFINITE =  0.902155
+>|$Flux calculation - Time, Tfuel, Dmod, CB   1.300000e+03  9.000000e+02  7.000000e-01  0.000000e+00                      |>0134
+        K-INFINITE =  0.876419
+        K-INFINITE =  0.876232
+        K-INFINITE =  0.876232
+>|$Flux calculation - Time, Tfuel, Dmod, CB   1.450000e+03  9.000000e+02  7.000000e-01  0.000000e+00                      |>0134
+        K-INFINITE =  0.853839
+        K-INFINITE =  0.853626
+        K-INFINITE =  0.853625
+>|$Flux calculation - Time, Tfuel, Dmod, CB   1.600000e+03  9.000000e+02  7.000000e-01  0.000000e+00                      |>0134
+        K-INFINITE =  0.834392
+        K-INFINITE =  0.834157
+        K-INFINITE =  0.834156
+>|$Flux calculation - Time, Tfuel, Dmod, CB   1.800000e+03  9.000000e+02  7.000000e-01  0.000000e+00                      |>0134
+        K-INFINITE =  0.812832
+        K-INFINITE =  0.812561
+        K-INFINITE =  0.812560
+>|$Flux calculation - Time, Tfuel, Dmod, CB   2.000000e+03  9.000000e+02  7.000000e-01  0.000000e+00                      |>0134
+        K-INFINITE =  0.795681
+        K-INFINITE =  0.795390
+        K-INFINITE =  0.795388
+>|$Flux calculation - Time, Tfuel, Dmod, CB   2.200000e+03  9.000000e+02  7.000000e-01  0.000000e+00                      |>0134
+        K-INFINITE =  0.782229
+        K-INFINITE =  0.781921
+        K-INFINITE =  0.781919
+        K-INFINITE =  1.287307
+        K-INFINITE =  1.287953
+        K-INFINITE =  1.287952
+>|$Flux calculation - Time, Tfuel, Dmod, CB   2.500000e+00  1.500000e+03  7.000000e-01  0.000000e+00                      |>0134
+        K-INFINITE =  1.244557
+        K-INFINITE =  1.244647
+        K-INFINITE =  1.244647
+>|$Flux calculation - Time, Tfuel, Dmod, CB   5.000000e+00  1.500000e+03  7.000000e-01  0.000000e+00                      |>0134
+        K-INFINITE =  1.240799
+        K-INFINITE =  1.240947
+        K-INFINITE =  1.240947
+>|$Flux calculation - Time, Tfuel, Dmod, CB   1.000000e+01  1.500000e+03  7.000000e-01  0.000000e+00                      |>0134
+        K-INFINITE =  1.236467
+        K-INFINITE =  1.236613
+        K-INFINITE =  1.236613
+>|$Flux calculation - Time, Tfuel, Dmod, CB   2.000000e+01  1.500000e+03  7.000000e-01  0.000000e+00                      |>0134
+        K-INFINITE =  1.230654
+        K-INFINITE =  1.230798
+        K-INFINITE =  1.230799
+>|$Flux calculation - Time, Tfuel, Dmod, CB   3.000000e+01  1.500000e+03  7.000000e-01  0.000000e+00                      |>0134
+        K-INFINITE =  1.226392
+        K-INFINITE =  1.226537
+        K-INFINITE =  1.226538
+>|$Flux calculation - Time, Tfuel, Dmod, CB   4.000000e+01  1.500000e+03  7.000000e-01  0.000000e+00                      |>0134
+        K-INFINITE =  1.222253
+        K-INFINITE =  1.222398
+        K-INFINITE =  1.222397
+>|$Flux calculation - Time, Tfuel, Dmod, CB   5.000000e+01  1.500000e+03  7.000000e-01  0.000000e+00                      |>0134
+        K-INFINITE =  1.217940
+        K-INFINITE =  1.218082
+        K-INFINITE =  1.218082
+>|$Flux calculation - Time, Tfuel, Dmod, CB   1.000000e+02  1.500000e+03  7.000000e-01  0.000000e+00                      |>0134
+        K-INFINITE =  1.194590
+        K-INFINITE =  1.194705
+        K-INFINITE =  1.194705
+>|$Flux calculation - Time, Tfuel, Dmod, CB   1.500000e+02  1.500000e+03  7.000000e-01  0.000000e+00                      |>0134
+        K-INFINITE =  1.171015
+        K-INFINITE =  1.171117
+        K-INFINITE =  1.171117
+>|$Flux calculation - Time, Tfuel, Dmod, CB   2.000000e+02  1.500000e+03  7.000000e-01  0.000000e+00                      |>0134
+        K-INFINITE =  1.148713
+        K-INFINITE =  1.148805
+        K-INFINITE =  1.148805
+>|$Flux calculation - Time, Tfuel, Dmod, CB   2.500000e+02  1.500000e+03  7.000000e-01  0.000000e+00                      |>0134
+        K-INFINITE =  1.128035
+        K-INFINITE =  1.128115
+        K-INFINITE =  1.128115
+>|$Flux calculation - Time, Tfuel, Dmod, CB   3.000000e+02  1.500000e+03  7.000000e-01  0.000000e+00                      |>0134
+        K-INFINITE =  1.108924
+        K-INFINITE =  1.108993
+        K-INFINITE =  1.108993
+>|$Flux calculation - Time, Tfuel, Dmod, CB   4.000000e+02  1.500000e+03  7.000000e-01  0.000000e+00                      |>0134
+        K-INFINITE =  1.074596
+        K-INFINITE =  1.074617
+        K-INFINITE =  1.074617
+>|$Flux calculation - Time, Tfuel, Dmod, CB   5.000000e+02  1.500000e+03  7.000000e-01  0.000000e+00                      |>0134
+        K-INFINITE =  1.044288
+        K-INFINITE =  1.044288
+        K-INFINITE =  1.044288
+>|$Flux calculation - Time, Tfuel, Dmod, CB   6.000000e+02  1.500000e+03  7.000000e-01  0.000000e+00                      |>0134
+        K-INFINITE =  1.017024
+        K-INFINITE =  1.017001
+        K-INFINITE =  1.017001
+>|$Flux calculation - Time, Tfuel, Dmod, CB   7.000000e+02  1.500000e+03  7.000000e-01  0.000000e+00                      |>0134
+        K-INFINITE =  0.992124
+        K-INFINITE =  0.992078
+        K-INFINITE =  0.992078
+>|$Flux calculation - Time, Tfuel, Dmod, CB   8.500000e+02  1.500000e+03  7.000000e-01  0.000000e+00                      |>0134
+        K-INFINITE =  0.958249
+        K-INFINITE =  0.958150
+        K-INFINITE =  0.958150
+>|$Flux calculation - Time, Tfuel, Dmod, CB   1.000000e+03  1.500000e+03  7.000000e-01  0.000000e+00                      |>0134
+        K-INFINITE =  0.928063
+        K-INFINITE =  0.927934
+        K-INFINITE =  0.927933
+>|$Flux calculation - Time, Tfuel, Dmod, CB   1.150000e+03  1.500000e+03  7.000000e-01  0.000000e+00                      |>0134
+        K-INFINITE =  0.901264
+        K-INFINITE =  0.901105
+        K-INFINITE =  0.901105
+>|$Flux calculation - Time, Tfuel, Dmod, CB   1.300000e+03  1.500000e+03  7.000000e-01  0.000000e+00                      |>0134
+        K-INFINITE =  0.877596
+        K-INFINITE =  0.877410
+        K-INFINITE =  0.877410
+>|$Flux calculation - Time, Tfuel, Dmod, CB   1.450000e+03  1.500000e+03  7.000000e-01  0.000000e+00                      |>0134
+        K-INFINITE =  0.856856
+        K-INFINITE =  0.856645
+        K-INFINITE =  0.856644
+>|$Flux calculation - Time, Tfuel, Dmod, CB   1.600000e+03  1.500000e+03  7.000000e-01  0.000000e+00                      |>0134
+        K-INFINITE =  0.838841
+        K-INFINITE =  0.838608
+        K-INFINITE =  0.838607
+>|$Flux calculation - Time, Tfuel, Dmod, CB   1.800000e+03  1.500000e+03  7.000000e-01  0.000000e+00                      |>0134
+        K-INFINITE =  0.818596
+        K-INFINITE =  0.818329
+        K-INFINITE =  0.818327
+>|$Flux calculation - Time, Tfuel, Dmod, CB   2.000000e+03  1.500000e+03  7.000000e-01  0.000000e+00                      |>0134
+        K-INFINITE =  0.802172
+        K-INFINITE =  0.801884
+        K-INFINITE =  0.801883
+>|$Flux calculation - Time, Tfuel, Dmod, CB   2.200000e+03  1.500000e+03  7.000000e-01  0.000000e+00                      |>0134
+        K-INFINITE =  0.788997
+        K-INFINITE =  0.788692
+        K-INFINITE =  0.788690
+        K-INFINITE =  1.387606
+        K-INFINITE =  1.388463
+        K-INFINITE =  1.388461
+        K-INFINITE =  1.388461
+>|$Flux calculation - Time, Tfuel, Dmod, CB   2.500000e+00  3.000000e+02  1.000000e+00  0.000000e+00                      |>0134
+        K-INFINITE =  1.340538
+        K-INFINITE =  1.340655
+        K-INFINITE =  1.340655
+>|$Flux calculation - Time, Tfuel, Dmod, CB   5.000000e+00  3.000000e+02  1.000000e+00  0.000000e+00                      |>0134
+        K-INFINITE =  1.336616
+        K-INFINITE =  1.336798
+        K-INFINITE =  1.336797
+>|$Flux calculation - Time, Tfuel, Dmod, CB   1.000000e+01  3.000000e+02  1.000000e+00  0.000000e+00                      |>0134
+        K-INFINITE =  1.331761
+        K-INFINITE =  1.331941
+        K-INFINITE =  1.331941
+>|$Flux calculation - Time, Tfuel, Dmod, CB   2.000000e+01  3.000000e+02  1.000000e+00  0.000000e+00                      |>0134
+        K-INFINITE =  1.325641
+        K-INFINITE =  1.325820
+        K-INFINITE =  1.325820
+>|$Flux calculation - Time, Tfuel, Dmod, CB   3.000000e+01  3.000000e+02  1.000000e+00  0.000000e+00                      |>0134
+        K-INFINITE =  1.321331
+        K-INFINITE =  1.321512
+        K-INFINITE =  1.321512
+>|$Flux calculation - Time, Tfuel, Dmod, CB   4.000000e+01  3.000000e+02  1.000000e+00  0.000000e+00                      |>0134
+        K-INFINITE =  1.317200
+        K-INFINITE =  1.317381
+        K-INFINITE =  1.317381
+>|$Flux calculation - Time, Tfuel, Dmod, CB   5.000000e+01  3.000000e+02  1.000000e+00  0.000000e+00                      |>0134
+        K-INFINITE =  1.312946
+        K-INFINITE =  1.313127
+        K-INFINITE =  1.313127
+>|$Flux calculation - Time, Tfuel, Dmod, CB   1.000000e+02  3.000000e+02  1.000000e+00  0.000000e+00                      |>0134
+        K-INFINITE =  1.290176
+        K-INFINITE =  1.290331
+        K-INFINITE =  1.290331
+>|$Flux calculation - Time, Tfuel, Dmod, CB   1.500000e+02  3.000000e+02  1.000000e+00  0.000000e+00                      |>0134
+        K-INFINITE =  1.266547
+        K-INFINITE =  1.266695
+        K-INFINITE =  1.266695
+>|$Flux calculation - Time, Tfuel, Dmod, CB   2.000000e+02  3.000000e+02  1.000000e+00  0.000000e+00                      |>0134
+        K-INFINITE =  1.243152
+        K-INFINITE =  1.243295
+        K-INFINITE =  1.243294
+>|$Flux calculation - Time, Tfuel, Dmod, CB   2.500000e+02  3.000000e+02  1.000000e+00  0.000000e+00                      |>0134
+        K-INFINITE =  1.220372
+        K-INFINITE =  1.220507
+        K-INFINITE =  1.220507
+>|$Flux calculation - Time, Tfuel, Dmod, CB   3.000000e+02  3.000000e+02  1.000000e+00  0.000000e+00                      |>0134
+        K-INFINITE =  1.198280
+        K-INFINITE =  1.198406
+        K-INFINITE =  1.198407
+>|$Flux calculation - Time, Tfuel, Dmod, CB   4.000000e+02  3.000000e+02  1.000000e+00  0.000000e+00                      |>0134
+        K-INFINITE =  1.155872
+        K-INFINITE =  1.155938
+        K-INFINITE =  1.155938
+>|$Flux calculation - Time, Tfuel, Dmod, CB   5.000000e+02  3.000000e+02  1.000000e+00  0.000000e+00                      |>0134
+        K-INFINITE =  1.115260
+        K-INFINITE =  1.115301
+        K-INFINITE =  1.115301
+>|$Flux calculation - Time, Tfuel, Dmod, CB   6.000000e+02  3.000000e+02  1.000000e+00  0.000000e+00                      |>0134
+        K-INFINITE =  1.075978
+        K-INFINITE =  1.075989
+        K-INFINITE =  1.075990
+>|$Flux calculation - Time, Tfuel, Dmod, CB   7.000000e+02  3.000000e+02  1.000000e+00  0.000000e+00                      |>0134
+        K-INFINITE =  1.037742
+        K-INFINITE =  1.037720
+        K-INFINITE =  1.037720
+>|$Flux calculation - Time, Tfuel, Dmod, CB   8.500000e+02  3.000000e+02  1.000000e+00  0.000000e+00                      |>0134
+        K-INFINITE =  0.982297
+        K-INFINITE =  0.982191
+        K-INFINITE =  0.982191
+>|$Flux calculation - Time, Tfuel, Dmod, CB   1.000000e+03  3.000000e+02  1.000000e+00  0.000000e+00                      |>0134
+        K-INFINITE =  0.930131
+        K-INFINITE =  0.929973
+        K-INFINITE =  0.929972
+>|$Flux calculation - Time, Tfuel, Dmod, CB   1.150000e+03  3.000000e+02  1.000000e+00  0.000000e+00                      |>0134
+        K-INFINITE =  0.882753
+        K-INFINITE =  0.882545
+        K-INFINITE =  0.882544
+>|$Flux calculation - Time, Tfuel, Dmod, CB   1.300000e+03  3.000000e+02  1.000000e+00  0.000000e+00                      |>0134
+        K-INFINITE =  0.841675
+        K-INFINITE =  0.841422
+        K-INFINITE =  0.841421
+>|$Flux calculation - Time, Tfuel, Dmod, CB   1.450000e+03  3.000000e+02  1.000000e+00  0.000000e+00                      |>0134
+        K-INFINITE =  0.807933
+        K-INFINITE =  0.807642
+        K-INFINITE =  0.807640
+>|$Flux calculation - Time, Tfuel, Dmod, CB   1.600000e+03  3.000000e+02  1.000000e+00  0.000000e+00                      |>0134
+        K-INFINITE =  0.781658
+        K-INFINITE =  0.781337
+        K-INFINITE =  0.781335
+        K-INFINITE =  0.781335
+>|$Flux calculation - Time, Tfuel, Dmod, CB   1.800000e+03  3.000000e+02  1.000000e+00  0.000000e+00                      |>0134
+        K-INFINITE =  0.756487
+        K-INFINITE =  0.756127
+        K-INFINITE =  0.756125
+        K-INFINITE =  0.756125
+>|$Flux calculation - Time, Tfuel, Dmod, CB   2.000000e+03  3.000000e+02  1.000000e+00  0.000000e+00                      |>0134
+        K-INFINITE =  0.740023
+        K-INFINITE =  0.739645
+        K-INFINITE =  0.739642
+        K-INFINITE =  0.739642
+>|$Flux calculation - Time, Tfuel, Dmod, CB   2.200000e+03  3.000000e+02  1.000000e+00  0.000000e+00                      |>0134
+        K-INFINITE =  0.729375
+        K-INFINITE =  0.728983
+        K-INFINITE =  0.728981
+        K-INFINITE =  0.728981
+        K-INFINITE =  1.364729
+        K-INFINITE =  1.365575
+        K-INFINITE =  1.365573
+        K-INFINITE =  1.365572
+>|$Flux calculation - Time, Tfuel, Dmod, CB   2.500000e+00  9.000000e+02  1.000000e+00  0.000000e+00                      |>0134
+        K-INFINITE =  1.318648
+        K-INFINITE =  1.318769
+        K-INFINITE =  1.318770
+>|$Flux calculation - Time, Tfuel, Dmod, CB   5.000000e+00  9.000000e+02  1.000000e+00  0.000000e+00                      |>0134
+        K-INFINITE =  1.314817
+        K-INFINITE =  1.315005
+        K-INFINITE =  1.315005
+>|$Flux calculation - Time, Tfuel, Dmod, CB   1.000000e+01  9.000000e+02  1.000000e+00  0.000000e+00                      |>0134
+        K-INFINITE =  1.310107
+        K-INFINITE =  1.310293
+        K-INFINITE =  1.310294
+>|$Flux calculation - Time, Tfuel, Dmod, CB   2.000000e+01  9.000000e+02  1.000000e+00  0.000000e+00                      |>0134
+        K-INFINITE =  1.304204
+        K-INFINITE =  1.304389
+        K-INFINITE =  1.304388
+>|$Flux calculation - Time, Tfuel, Dmod, CB   3.000000e+01  9.000000e+02  1.000000e+00  0.000000e+00                      |>0134
+        K-INFINITE =  1.300054
+        K-INFINITE =  1.300241
+        K-INFINITE =  1.300241
+>|$Flux calculation - Time, Tfuel, Dmod, CB   4.000000e+01  9.000000e+02  1.000000e+00  0.000000e+00                      |>0134
+        K-INFINITE =  1.296067
+        K-INFINITE =  1.296253
+        K-INFINITE =  1.296253
+>|$Flux calculation - Time, Tfuel, Dmod, CB   5.000000e+01  9.000000e+02  1.000000e+00  0.000000e+00                      |>0134
+        K-INFINITE =  1.291946
+        K-INFINITE =  1.292132
+        K-INFINITE =  1.292132
+>|$Flux calculation - Time, Tfuel, Dmod, CB   1.000000e+02  9.000000e+02  1.000000e+00  0.000000e+00                      |>0134
+        K-INFINITE =  1.269719
+        K-INFINITE =  1.269880
+        K-INFINITE =  1.269879
+>|$Flux calculation - Time, Tfuel, Dmod, CB   1.500000e+02  9.000000e+02  1.000000e+00  0.000000e+00                      |>0134
+        K-INFINITE =  1.246567
+        K-INFINITE =  1.246718
+        K-INFINITE =  1.246718
+>|$Flux calculation - Time, Tfuel, Dmod, CB   2.000000e+02  9.000000e+02  1.000000e+00  0.000000e+00                      |>0134
+        K-INFINITE =  1.223701
+        K-INFINITE =  1.223844
+        K-INFINITE =  1.223844
+>|$Flux calculation - Time, Tfuel, Dmod, CB   2.500000e+02  9.000000e+02  1.000000e+00  0.000000e+00                      |>0134
+        K-INFINITE =  1.201569
+        K-INFINITE =  1.201703
+        K-INFINITE =  1.201703
+>|$Flux calculation - Time, Tfuel, Dmod, CB   3.000000e+02  9.000000e+02  1.000000e+00  0.000000e+00                      |>0134
+        K-INFINITE =  1.180275
+        K-INFINITE =  1.180399
+        K-INFINITE =  1.180399
+>|$Flux calculation - Time, Tfuel, Dmod, CB   4.000000e+02  9.000000e+02  1.000000e+00  0.000000e+00                      |>0134
+        K-INFINITE =  1.139953
+        K-INFINITE =  1.140018
+        K-INFINITE =  1.140018
+>|$Flux calculation - Time, Tfuel, Dmod, CB   5.000000e+02  9.000000e+02  1.000000e+00  0.000000e+00                      |>0134
+        K-INFINITE =  1.101987
+        K-INFINITE =  1.102027
+        K-INFINITE =  1.102027
+>|$Flux calculation - Time, Tfuel, Dmod, CB   6.000000e+02  9.000000e+02  1.000000e+00  0.000000e+00                      |>0134
+        K-INFINITE =  1.065799
+        K-INFINITE =  1.065809
+        K-INFINITE =  1.065809
+>|$Flux calculation - Time, Tfuel, Dmod, CB   7.000000e+02  9.000000e+02  1.000000e+00  0.000000e+00                      |>0134
+        K-INFINITE =  1.031003
+        K-INFINITE =  1.030980
+        K-INFINITE =  1.030980
+>|$Flux calculation - Time, Tfuel, Dmod, CB   8.500000e+02  9.000000e+02  1.000000e+00  0.000000e+00                      |>0134
+        K-INFINITE =  0.981095
+        K-INFINITE =  0.980994
+        K-INFINITE =  0.980993
+>|$Flux calculation - Time, Tfuel, Dmod, CB   1.000000e+03  9.000000e+02  1.000000e+00  0.000000e+00                      |>0134
+        K-INFINITE =  0.934412
+        K-INFINITE =  0.934262
+        K-INFINITE =  0.934262
+>|$Flux calculation - Time, Tfuel, Dmod, CB   1.150000e+03  9.000000e+02  1.000000e+00  0.000000e+00                      |>0134
+        K-INFINITE =  0.891850
+        K-INFINITE =  0.891653
+        K-INFINITE =  0.891652
+>|$Flux calculation - Time, Tfuel, Dmod, CB   1.300000e+03  9.000000e+02  1.000000e+00  0.000000e+00                      |>0134
+        K-INFINITE =  0.854350
+        K-INFINITE =  0.854109
+        K-INFINITE =  0.854108
+>|$Flux calculation - Time, Tfuel, Dmod, CB   1.450000e+03  9.000000e+02  1.000000e+00  0.000000e+00                      |>0134
+        K-INFINITE =  0.822633
+        K-INFINITE =  0.822354
+        K-INFINITE =  0.822353
+>|$Flux calculation - Time, Tfuel, Dmod, CB   1.600000e+03  9.000000e+02  1.000000e+00  0.000000e+00                      |>0134
+        K-INFINITE =  0.796906
+        K-INFINITE =  0.796597
+        K-INFINITE =  0.796595
+>|$Flux calculation - Time, Tfuel, Dmod, CB   1.800000e+03  9.000000e+02  1.000000e+00  0.000000e+00                      |>0134
+        K-INFINITE =  0.770948
+        K-INFINITE =  0.770597
+        K-INFINITE =  0.770595
+        K-INFINITE =  0.770595
+>|$Flux calculation - Time, Tfuel, Dmod, CB   2.000000e+03  9.000000e+02  1.000000e+00  0.000000e+00                      |>0134
+        K-INFINITE =  0.752919
+        K-INFINITE =  0.752546
+        K-INFINITE =  0.752543
+        K-INFINITE =  0.752543
+>|$Flux calculation - Time, Tfuel, Dmod, CB   2.200000e+03  9.000000e+02  1.000000e+00  0.000000e+00                      |>0134
+        K-INFINITE =  0.740700
+        K-INFINITE =  0.740311
+        K-INFINITE =  0.740308
+        K-INFINITE =  0.740308
+        K-INFINITE =  1.348370
+        K-INFINITE =  1.349198
+        K-INFINITE =  1.349197
+        K-INFINITE =  1.349196
+>|$Flux calculation - Time, Tfuel, Dmod, CB   2.500000e+00  1.500000e+03  1.000000e+00  0.000000e+00                      |>0134
+        K-INFINITE =  1.303001
+        K-INFINITE =  1.303125
+        K-INFINITE =  1.303124
+>|$Flux calculation - Time, Tfuel, Dmod, CB   5.000000e+00  1.500000e+03  1.000000e+00  0.000000e+00                      |>0134
+        K-INFINITE =  1.299239
+        K-INFINITE =  1.299429
+        K-INFINITE =  1.299429
+>|$Flux calculation - Time, Tfuel, Dmod, CB   1.000000e+01  1.500000e+03  1.000000e+00  0.000000e+00                      |>0134
+        K-INFINITE =  1.294633
+        K-INFINITE =  1.294821
+        K-INFINITE =  1.294821
+>|$Flux calculation - Time, Tfuel, Dmod, CB   2.000000e+01  1.500000e+03  1.000000e+00  0.000000e+00                      |>0134
+        K-INFINITE =  1.288879
+        K-INFINITE =  1.289066
+        K-INFINITE =  1.289066
+>|$Flux calculation - Time, Tfuel, Dmod, CB   3.000000e+01  1.500000e+03  1.000000e+00  0.000000e+00                      |>0134
+        K-INFINITE =  1.284840
+        K-INFINITE =  1.285028
+        K-INFINITE =  1.285028
+>|$Flux calculation - Time, Tfuel, Dmod, CB   4.000000e+01  1.500000e+03  1.000000e+00  0.000000e+00                      |>0134
+        K-INFINITE =  1.280948
+        K-INFINITE =  1.281136
+        K-INFINITE =  1.281136
+>|$Flux calculation - Time, Tfuel, Dmod, CB   5.000000e+01  1.500000e+03  1.000000e+00  0.000000e+00                      |>0134
+        K-INFINITE =  1.276914
+        K-INFINITE =  1.277101
+        K-INFINITE =  1.277101
+>|$Flux calculation - Time, Tfuel, Dmod, CB   1.000000e+02  1.500000e+03  1.000000e+00  0.000000e+00                      |>0134
+        K-INFINITE =  1.255038
+        K-INFINITE =  1.255199
+        K-INFINITE =  1.255199
+>|$Flux calculation - Time, Tfuel, Dmod, CB   1.500000e+02  1.500000e+03  1.000000e+00  0.000000e+00                      |>0134
+        K-INFINITE =  1.232199
+        K-INFINITE =  1.232350
+        K-INFINITE =  1.232351
+>|$Flux calculation - Time, Tfuel, Dmod, CB   2.000000e+02  1.500000e+03  1.000000e+00  0.000000e+00                      |>0134
+        K-INFINITE =  1.209688
+        K-INFINITE =  1.209829
+        K-INFINITE =  1.209829
+>|$Flux calculation - Time, Tfuel, Dmod, CB   2.500000e+02  1.500000e+03  1.000000e+00  0.000000e+00                      |>0134
+        K-INFINITE =  1.187988
+        K-INFINITE =  1.188119
+        K-INFINITE =  1.188119
+>|$Flux calculation - Time, Tfuel, Dmod, CB   3.000000e+02  1.500000e+03  1.000000e+00  0.000000e+00                      |>0134
+        K-INFINITE =  1.167224
+        K-INFINITE =  1.167344
+        K-INFINITE =  1.167345
+>|$Flux calculation - Time, Tfuel, Dmod, CB   4.000000e+02  1.500000e+03  1.000000e+00  0.000000e+00                      |>0134
+        K-INFINITE =  1.128271
+        K-INFINITE =  1.128334
+        K-INFINITE =  1.128334
+>|$Flux calculation - Time, Tfuel, Dmod, CB   5.000000e+02  1.500000e+03  1.000000e+00  0.000000e+00                      |>0134
+        K-INFINITE =  1.092045
+        K-INFINITE =  1.092081
+        K-INFINITE =  1.092081
+>|$Flux calculation - Time, Tfuel, Dmod, CB   6.000000e+02  1.500000e+03  1.000000e+00  0.000000e+00                      |>0134
+        K-INFINITE =  1.057896
+        K-INFINITE =  1.057904
+        K-INFINITE =  1.057904
+>|$Flux calculation - Time, Tfuel, Dmod, CB   7.000000e+02  1.500000e+03  1.000000e+00  0.000000e+00                      |>0134
+        K-INFINITE =  1.025378
+        K-INFINITE =  1.025353
+        K-INFINITE =  1.025353
+>|$Flux calculation - Time, Tfuel, Dmod, CB   8.500000e+02  1.500000e+03  1.000000e+00  0.000000e+00                      |>0134
+        K-INFINITE =  0.979163
+        K-INFINITE =  0.979064
+        K-INFINITE =  0.979063
+>|$Flux calculation - Time, Tfuel, Dmod, CB   1.000000e+03  1.500000e+03  1.000000e+00  0.000000e+00                      |>0134
+        K-INFINITE =  0.936190
+        K-INFINITE =  0.936044
+        K-INFINITE =  0.936044
+>|$Flux calculation - Time, Tfuel, Dmod, CB   1.150000e+03  1.500000e+03  1.000000e+00  0.000000e+00                      |>0134
+        K-INFINITE =  0.896985
+        K-INFINITE =  0.896794
+        K-INFINITE =  0.896793
+>|$Flux calculation - Time, Tfuel, Dmod, CB   1.300000e+03  1.500000e+03  1.000000e+00  0.000000e+00                      |>0134
+        K-INFINITE =  0.862150
+        K-INFINITE =  0.861917
+        K-INFINITE =  0.861916
+>|$Flux calculation - Time, Tfuel, Dmod, CB   1.450000e+03  1.500000e+03  1.000000e+00  0.000000e+00                      |>0134
+        K-INFINITE =  0.832185
+        K-INFINITE =  0.831915
+        K-INFINITE =  0.831913
+>|$Flux calculation - Time, Tfuel, Dmod, CB   1.600000e+03  1.500000e+03  1.000000e+00  0.000000e+00                      |>0134
+        K-INFINITE =  0.807273
+        K-INFINITE =  0.806971
+        K-INFINITE =  0.806970
+>|$Flux calculation - Time, Tfuel, Dmod, CB   1.800000e+03  1.500000e+03  1.000000e+00  0.000000e+00                      |>0134
+        K-INFINITE =  0.781285
+        K-INFINITE =  0.780940
+        K-INFINITE =  0.780938
+        K-INFINITE =  0.780938
+>|$Flux calculation - Time, Tfuel, Dmod, CB   2.000000e+03  1.500000e+03  1.000000e+00  0.000000e+00                      |>0134
+        K-INFINITE =  0.762466
+        K-INFINITE =  0.762097
+        K-INFINITE =  0.762095
+        K-INFINITE =  0.762095
+>|$Flux calculation - Time, Tfuel, Dmod, CB   2.200000e+03  1.500000e+03  1.000000e+00  0.000000e+00                      |>0134
+        K-INFINITE =  0.749219
+        K-INFINITE =  0.748833
+        K-INFINITE =  0.748830
+        K-INFINITE =  0.748830
+        K-INFINITE =  1.211772
+        K-INFINITE =  1.212140
+        K-INFINITE =  1.212139
+>|$Flux calculation - Time, Tfuel, Dmod, CB   2.500000e+00  3.000000e+02  7.000000e-01  1.200000e+03                      |>0134
+        K-INFINITE =  1.174466
+        K-INFINITE =  1.174522
+        K-INFINITE =  1.174522
+>|$Flux calculation - Time, Tfuel, Dmod, CB   5.000000e+00  3.000000e+02  7.000000e-01  1.200000e+03                      |>0134
+        K-INFINITE =  1.171212
+        K-INFINITE =  1.171305
+        K-INFINITE =  1.171305
+>|$Flux calculation - Time, Tfuel, Dmod, CB   1.000000e+01  3.000000e+02  7.000000e-01  1.200000e+03                      |>0134
+        K-INFINITE =  1.167649
+        K-INFINITE =  1.167741
+        K-INFINITE =  1.167741
+>|$Flux calculation - Time, Tfuel, Dmod, CB   2.000000e+01  3.000000e+02  7.000000e-01  1.200000e+03                      |>0134
+        K-INFINITE =  1.163081
+        K-INFINITE =  1.163171
+        K-INFINITE =  1.163172
+>|$Flux calculation - Time, Tfuel, Dmod, CB   3.000000e+01  3.000000e+02  7.000000e-01  1.200000e+03                      |>0134
+        K-INFINITE =  1.159819
+        K-INFINITE =  1.159910
+        K-INFINITE =  1.159911
+>|$Flux calculation - Time, Tfuel, Dmod, CB   4.000000e+01  3.000000e+02  7.000000e-01  1.200000e+03                      |>0134
+        K-INFINITE =  1.156610
+        K-INFINITE =  1.156700
+        K-INFINITE =  1.156700
+>|$Flux calculation - Time, Tfuel, Dmod, CB   5.000000e+01  3.000000e+02  7.000000e-01  1.200000e+03                      |>0134
+        K-INFINITE =  1.153196
+        K-INFINITE =  1.153285
+        K-INFINITE =  1.153285
+>|$Flux calculation - Time, Tfuel, Dmod, CB   1.000000e+02  3.000000e+02  7.000000e-01  1.200000e+03                      |>0134
+        K-INFINITE =  1.134031
+        K-INFINITE =  1.134099
+        K-INFINITE =  1.134099
+>|$Flux calculation - Time, Tfuel, Dmod, CB   1.500000e+02  3.000000e+02  7.000000e-01  1.200000e+03                      |>0134
+        K-INFINITE =  1.114038
+        K-INFINITE =  1.114095
+        K-INFINITE =  1.114095
+>|$Flux calculation - Time, Tfuel, Dmod, CB   2.000000e+02  3.000000e+02  7.000000e-01  1.200000e+03                      |>0134
+        K-INFINITE =  1.094655
+        K-INFINITE =  1.094701
+        K-INFINITE =  1.094701
+>|$Flux calculation - Time, Tfuel, Dmod, CB   2.500000e+02  3.000000e+02  7.000000e-01  1.200000e+03                      |>0134
+        K-INFINITE =  1.076259
+        K-INFINITE =  1.076295
+        K-INFINITE =  1.076295
+>|$Flux calculation - Time, Tfuel, Dmod, CB   3.000000e+02  3.000000e+02  7.000000e-01  1.200000e+03                      |>0134
+        K-INFINITE =  1.058865
+        K-INFINITE =  1.058890
+        K-INFINITE =  1.058890
+>|$Flux calculation - Time, Tfuel, Dmod, CB   4.000000e+02  3.000000e+02  7.000000e-01  1.200000e+03                      |>0134
+        K-INFINITE =  1.026583
+        K-INFINITE =  1.026566
+        K-INFINITE =  1.026566
+>|$Flux calculation - Time, Tfuel, Dmod, CB   5.000000e+02  3.000000e+02  7.000000e-01  1.200000e+03                      |>0134
+        K-INFINITE =  0.997033
+        K-INFINITE =  0.996994
+        K-INFINITE =  0.996994
+>|$Flux calculation - Time, Tfuel, Dmod, CB   6.000000e+02  3.000000e+02  7.000000e-01  1.200000e+03                      |>0134
+        K-INFINITE =  0.969703
+        K-INFINITE =  0.969642
+        K-INFINITE =  0.969641
+>|$Flux calculation - Time, Tfuel, Dmod, CB   7.000000e+02  3.000000e+02  7.000000e-01  1.200000e+03                      |>0134
+        K-INFINITE =  0.944219
+        K-INFINITE =  0.944134
+        K-INFINITE =  0.944134
+>|$Flux calculation - Time, Tfuel, Dmod, CB   8.500000e+02  3.000000e+02  7.000000e-01  1.200000e+03                      |>0134
+        K-INFINITE =  0.908931
+        K-INFINITE =  0.908797
+        K-INFINITE =  0.908796
+>|$Flux calculation - Time, Tfuel, Dmod, CB   1.000000e+03  3.000000e+02  7.000000e-01  1.200000e+03                      |>0134
+        K-INFINITE =  0.877152
+        K-INFINITE =  0.876985
+        K-INFINITE =  0.876985
+>|$Flux calculation - Time, Tfuel, Dmod, CB   1.150000e+03  3.000000e+02  7.000000e-01  1.200000e+03                      |>0134
+        K-INFINITE =  0.848905
+        K-INFINITE =  0.848708
+        K-INFINITE =  0.848707
+>|$Flux calculation - Time, Tfuel, Dmod, CB   1.300000e+03  3.000000e+02  7.000000e-01  1.200000e+03                      |>0134
+        K-INFINITE =  0.824127
+        K-INFINITE =  0.823903
+        K-INFINITE =  0.823901
+>|$Flux calculation - Time, Tfuel, Dmod, CB   1.450000e+03  3.000000e+02  7.000000e-01  1.200000e+03                      |>0134
+        K-INFINITE =  0.802719
+        K-INFINITE =  0.802470
+        K-INFINITE =  0.802468
+>|$Flux calculation - Time, Tfuel, Dmod, CB   1.600000e+03  3.000000e+02  7.000000e-01  1.200000e+03                      |>0134
+        K-INFINITE =  0.784502
+        K-INFINITE =  0.784230
+        K-INFINITE =  0.784229
+>|$Flux calculation - Time, Tfuel, Dmod, CB   1.800000e+03  3.000000e+02  7.000000e-01  1.200000e+03                      |>0134
+        K-INFINITE =  0.764629
+        K-INFINITE =  0.764326
+        K-INFINITE =  0.764324
+>|$Flux calculation - Time, Tfuel, Dmod, CB   2.000000e+03  3.000000e+02  7.000000e-01  1.200000e+03                      |>0134
+        K-INFINITE =  0.749165
+        K-INFINITE =  0.748843
+        K-INFINITE =  0.748841
+>|$Flux calculation - Time, Tfuel, Dmod, CB   2.200000e+03  3.000000e+02  7.000000e-01  1.200000e+03                      |>0134
+        K-INFINITE =  0.737325
+        K-INFINITE =  0.736988
+        K-INFINITE =  0.736986
+        K-INFINITE =  0.736986
+        K-INFINITE =  1.187503
+        K-INFINITE =  1.187844
+        K-INFINITE =  1.187844
+>|$Flux calculation - Time, Tfuel, Dmod, CB   2.500000e+00  9.000000e+02  7.000000e-01  1.200000e+03                      |>0134
+        K-INFINITE =  1.151147
+        K-INFINITE =  1.151197
+        K-INFINITE =  1.151197
+>|$Flux calculation - Time, Tfuel, Dmod, CB   5.000000e+00  9.000000e+02  7.000000e-01  1.200000e+03                      |>0134
+        K-INFINITE =  1.148012
+        K-INFINITE =  1.148099
+        K-INFINITE =  1.148099
+>|$Flux calculation - Time, Tfuel, Dmod, CB   1.000000e+01  9.000000e+02  7.000000e-01  1.200000e+03                      |>0134
+        K-INFINITE =  1.144651
+        K-INFINITE =  1.144738
+        K-INFINITE =  1.144738
+>|$Flux calculation - Time, Tfuel, Dmod, CB   2.000000e+01  9.000000e+02  7.000000e-01  1.200000e+03                      |>0134
+        K-INFINITE =  1.140419
+        K-INFINITE =  1.140504
+        K-INFINITE =  1.140504
+>|$Flux calculation - Time, Tfuel, Dmod, CB   3.000000e+01  9.000000e+02  7.000000e-01  1.200000e+03                      |>0134
+        K-INFINITE =  1.137427
+        K-INFINITE =  1.137512
+        K-INFINITE =  1.137512
+>|$Flux calculation - Time, Tfuel, Dmod, CB   4.000000e+01  9.000000e+02  7.000000e-01  1.200000e+03                      |>0134
+        K-INFINITE =  1.134456
+        K-INFINITE =  1.134539
+        K-INFINITE =  1.134539
+>|$Flux calculation - Time, Tfuel, Dmod, CB   5.000000e+01  9.000000e+02  7.000000e-01  1.200000e+03                      |>0134
+        K-INFINITE =  1.131259
+        K-INFINITE =  1.131341
+        K-INFINITE =  1.131341
+>|$Flux calculation - Time, Tfuel, Dmod, CB   1.000000e+02  9.000000e+02  7.000000e-01  1.200000e+03                      |>0134
+        K-INFINITE =  1.112978
+        K-INFINITE =  1.113040
+        K-INFINITE =  1.113040
+>|$Flux calculation - Time, Tfuel, Dmod, CB   1.500000e+02  9.000000e+02  7.000000e-01  1.200000e+03                      |>0134
+        K-INFINITE =  1.093750
+        K-INFINITE =  1.093798
+        K-INFINITE =  1.093798
+>|$Flux calculation - Time, Tfuel, Dmod, CB   2.000000e+02  9.000000e+02  7.000000e-01  1.200000e+03                      |>0134
+        K-INFINITE =  1.075167
+        K-INFINITE =  1.075204
+        K-INFINITE =  1.075204
+>|$Flux calculation - Time, Tfuel, Dmod, CB   2.500000e+02  9.000000e+02  7.000000e-01  1.200000e+03                      |>0134
+        K-INFINITE =  1.057672
+        K-INFINITE =  1.057697
+        K-INFINITE =  1.057697
+>|$Flux calculation - Time, Tfuel, Dmod, CB   3.000000e+02  9.000000e+02  7.000000e-01  1.200000e+03                      |>0134
+        K-INFINITE =  1.041293
+        K-INFINITE =  1.041308
+        K-INFINITE =  1.041308
+>|$Flux calculation - Time, Tfuel, Dmod, CB   4.000000e+02  9.000000e+02  7.000000e-01  1.200000e+03                      |>0134
+        K-INFINITE =  1.011362
+        K-INFINITE =  1.011335
+        K-INFINITE =  1.011335
+>|$Flux calculation - Time, Tfuel, Dmod, CB   5.000000e+02  9.000000e+02  7.000000e-01  1.200000e+03                      |>0134
+        K-INFINITE =  0.984439
+        K-INFINITE =  0.984390
+        K-INFINITE =  0.984390
+>|$Flux calculation - Time, Tfuel, Dmod, CB   6.000000e+02  9.000000e+02  7.000000e-01  1.200000e+03                      |>0134
+        K-INFINITE =  0.959873
+        K-INFINITE =  0.959803
+        K-INFINITE =  0.959803
+>|$Flux calculation - Time, Tfuel, Dmod, CB   7.000000e+02  9.000000e+02  7.000000e-01  1.200000e+03                      |>0134
+        K-INFINITE =  0.937204
+        K-INFINITE =  0.937112
+        K-INFINITE =  0.937112
+>|$Flux calculation - Time, Tfuel, Dmod, CB   8.500000e+02  9.000000e+02  7.000000e-01  1.200000e+03                      |>0134
+        K-INFINITE =  0.906099
+        K-INFINITE =  0.905961
+        K-INFINITE =  0.905960
+>|$Flux calculation - Time, Tfuel, Dmod, CB   1.000000e+03  9.000000e+02  7.000000e-01  1.200000e+03                      |>0134
+        K-INFINITE =  0.878254
+        K-INFINITE =  0.878087
+        K-INFINITE =  0.878086
+>|$Flux calculation - Time, Tfuel, Dmod, CB   1.150000e+03  9.000000e+02  7.000000e-01  1.200000e+03                      |>0134
+        K-INFINITE =  0.853530
+        K-INFINITE =  0.853335
+        K-INFINITE =  0.853334
+>|$Flux calculation - Time, Tfuel, Dmod, CB   1.300000e+03  9.000000e+02  7.000000e-01  1.200000e+03                      |>0134
+        K-INFINITE =  0.831753
+        K-INFINITE =  0.831532
+        K-INFINITE =  0.831531
+>|$Flux calculation - Time, Tfuel, Dmod, CB   1.450000e+03  9.000000e+02  7.000000e-01  1.200000e+03                      |>0134
+        K-INFINITE =  0.812758
+        K-INFINITE =  0.812514
+        K-INFINITE =  0.812513
+>|$Flux calculation - Time, Tfuel, Dmod, CB   1.600000e+03  9.000000e+02  7.000000e-01  1.200000e+03                      |>0134
+        K-INFINITE =  0.796357
+        K-INFINITE =  0.796092
+        K-INFINITE =  0.796091
+>|$Flux calculation - Time, Tfuel, Dmod, CB   1.800000e+03  9.000000e+02  7.000000e-01  1.200000e+03                      |>0134
+        K-INFINITE =  0.778074
+        K-INFINITE =  0.777779
+        K-INFINITE =  0.777777
+>|$Flux calculation - Time, Tfuel, Dmod, CB   2.000000e+03  9.000000e+02  7.000000e-01  1.200000e+03                      |>0134
+        K-INFINITE =  0.763406
+        K-INFINITE =  0.763092
+        K-INFINITE =  0.763090
+>|$Flux calculation - Time, Tfuel, Dmod, CB   2.200000e+03  9.000000e+02  7.000000e-01  1.200000e+03                      |>0134
+        K-INFINITE =  0.751778
+        K-INFINITE =  0.751448
+        K-INFINITE =  0.751447
+        K-INFINITE =  1.170408
+        K-INFINITE =  1.170725
+        K-INFINITE =  1.170726
+>|$Flux calculation - Time, Tfuel, Dmod, CB   2.500000e+00  1.500000e+03  7.000000e-01  1.200000e+03                      |>0134
+        K-INFINITE =  1.134731
+        K-INFINITE =  1.134776
+        K-INFINITE =  1.134776
+>|$Flux calculation - Time, Tfuel, Dmod, CB   5.000000e+00  1.500000e+03  7.000000e-01  1.200000e+03                      |>0134
+        K-INFINITE =  1.131686
+        K-INFINITE =  1.131768
+        K-INFINITE =  1.131768
+>|$Flux calculation - Time, Tfuel, Dmod, CB   1.000000e+01  1.500000e+03  7.000000e-01  1.200000e+03                      |>0134
+        K-INFINITE =  1.128472
+        K-INFINITE =  1.128553
+        K-INFINITE =  1.128553
+>|$Flux calculation - Time, Tfuel, Dmod, CB   2.000000e+01  1.500000e+03  7.000000e-01  1.200000e+03                      |>0134
+        K-INFINITE =  1.124481
+        K-INFINITE =  1.124559
+        K-INFINITE =  1.124559
+>|$Flux calculation - Time, Tfuel, Dmod, CB   3.000000e+01  1.500000e+03  7.000000e-01  1.200000e+03                      |>0134
+        K-INFINITE =  1.121678
+        K-INFINITE =  1.121757
+        K-INFINITE =  1.121757
+>|$Flux calculation - Time, Tfuel, Dmod, CB   4.000000e+01  1.500000e+03  7.000000e-01  1.200000e+03                      |>0134
+        K-INFINITE =  1.118873
+        K-INFINITE =  1.118951
+        K-INFINITE =  1.118951
+>|$Flux calculation - Time, Tfuel, Dmod, CB   5.000000e+01  1.500000e+03  7.000000e-01  1.200000e+03                      |>0134
+        K-INFINITE =  1.115826
+        K-INFINITE =  1.115902
+        K-INFINITE =  1.115902
+>|$Flux calculation - Time, Tfuel, Dmod, CB   1.000000e+02  1.500000e+03  7.000000e-01  1.200000e+03                      |>0134
+        K-INFINITE =  1.098145
+        K-INFINITE =  1.098199
+        K-INFINITE =  1.098200
+>|$Flux calculation - Time, Tfuel, Dmod, CB   1.500000e+02  1.500000e+03  7.000000e-01  1.200000e+03                      |>0134
+        K-INFINITE =  1.079429
+        K-INFINITE =  1.079470
+        K-INFINITE =  1.079470
+>|$Flux calculation - Time, Tfuel, Dmod, CB   2.000000e+02  1.500000e+03  7.000000e-01  1.200000e+03                      |>0134
+        K-INFINITE =  1.061376
+        K-INFINITE =  1.061405
+        K-INFINITE =  1.061405
+>|$Flux calculation - Time, Tfuel, Dmod, CB   2.500000e+02  1.500000e+03  7.000000e-01  1.200000e+03                      |>0134
+        K-INFINITE =  1.044466
+        K-INFINITE =  1.044483
+        K-INFINITE =  1.044483
+>|$Flux calculation - Time, Tfuel, Dmod, CB   3.000000e+02  1.500000e+03  7.000000e-01  1.200000e+03                      |>0134
+        K-INFINITE =  1.028737
+        K-INFINITE =  1.028743
+        K-INFINITE =  1.028743
+>|$Flux calculation - Time, Tfuel, Dmod, CB   4.000000e+02  1.500000e+03  7.000000e-01  1.200000e+03                      |>0134
+        K-INFINITE =  1.000303
+        K-INFINITE =  1.000268
+        K-INFINITE =  1.000268
+>|$Flux calculation - Time, Tfuel, Dmod, CB   5.000000e+02  1.500000e+03  7.000000e-01  1.200000e+03                      |>0134
+        K-INFINITE =  0.975055
+        K-INFINITE =  0.974999
+        K-INFINITE =  0.974999
+>|$Flux calculation - Time, Tfuel, Dmod, CB   6.000000e+02  1.500000e+03  7.000000e-01  1.200000e+03                      |>0134
+        K-INFINITE =  0.952259
+        K-INFINITE =  0.952182
+        K-INFINITE =  0.952181
+>|$Flux calculation - Time, Tfuel, Dmod, CB   7.000000e+02  1.500000e+03  7.000000e-01  1.200000e+03                      |>0134
+        K-INFINITE =  0.931399
+        K-INFINITE =  0.931300
+        K-INFINITE =  0.931300
+>|$Flux calculation - Time, Tfuel, Dmod, CB   8.500000e+02  1.500000e+03  7.000000e-01  1.200000e+03                      |>0134
+        K-INFINITE =  0.902989
+        K-INFINITE =  0.902847
+        K-INFINITE =  0.902847
+>|$Flux calculation - Time, Tfuel, Dmod, CB   1.000000e+03  1.500000e+03  7.000000e-01  1.200000e+03                      |>0134
+        K-INFINITE =  0.877690
+        K-INFINITE =  0.877520
+        K-INFINITE =  0.877519
+>|$Flux calculation - Time, Tfuel, Dmod, CB   1.150000e+03  1.500000e+03  7.000000e-01  1.200000e+03                      |>0134
+        K-INFINITE =  0.855254
+        K-INFINITE =  0.855058
+        K-INFINITE =  0.855057
+>|$Flux calculation - Time, Tfuel, Dmod, CB   1.300000e+03  1.500000e+03  7.000000e-01  1.200000e+03                      |>0134
+        K-INFINITE =  0.835447
+        K-INFINITE =  0.835227
+        K-INFINITE =  0.835226
+>|$Flux calculation - Time, Tfuel, Dmod, CB   1.450000e+03  1.500000e+03  7.000000e-01  1.200000e+03                      |>0134
+        K-INFINITE =  0.818073
+        K-INFINITE =  0.817832
+        K-INFINITE =  0.817831
+>|$Flux calculation - Time, Tfuel, Dmod, CB   1.600000e+03  1.500000e+03  7.000000e-01  1.200000e+03                      |>0134
+        K-INFINITE =  0.802944
+        K-INFINITE =  0.802682
+        K-INFINITE =  0.802681
+>|$Flux calculation - Time, Tfuel, Dmod, CB   1.800000e+03  1.500000e+03  7.000000e-01  1.200000e+03                      |>0134
+        K-INFINITE =  0.785865
+        K-INFINITE =  0.785573
+        K-INFINITE =  0.785572
+>|$Flux calculation - Time, Tfuel, Dmod, CB   2.000000e+03  1.500000e+03  7.000000e-01  1.200000e+03                      |>0134
+        K-INFINITE =  0.771913
+        K-INFINITE =  0.771604
+        K-INFINITE =  0.771602
+>|$Flux calculation - Time, Tfuel, Dmod, CB   2.200000e+03  1.500000e+03  7.000000e-01  1.200000e+03                      |>0134
+        K-INFINITE =  0.760625
+        K-INFINITE =  0.760300
+        K-INFINITE =  0.760298
+        K-INFINITE =  1.210299
+        K-INFINITE =  1.210650
+        K-INFINITE =  1.210649
+>|$Flux calculation - Time, Tfuel, Dmod, CB   2.500000e+00  3.000000e+02  1.000000e+00  1.200000e+03                      |>0134
+        K-INFINITE =  1.173588
+        K-INFINITE =  1.173652
+        K-INFINITE =  1.173652
+>|$Flux calculation - Time, Tfuel, Dmod, CB   5.000000e+00  3.000000e+02  1.000000e+00  1.200000e+03                      |>0134
+        K-INFINITE =  1.170517
+        K-INFINITE =  1.170614
+        K-INFINITE =  1.170614
+>|$Flux calculation - Time, Tfuel, Dmod, CB   1.000000e+01  3.000000e+02  1.000000e+00  1.200000e+03                      |>0134
+        K-INFINITE =  1.166920
+        K-INFINITE =  1.167016
+        K-INFINITE =  1.167016
+>|$Flux calculation - Time, Tfuel, Dmod, CB   2.000000e+01  3.000000e+02  1.000000e+00  1.200000e+03                      |>0134
+        K-INFINITE =  1.162596
+        K-INFINITE =  1.162690
+        K-INFINITE =  1.162690
+>|$Flux calculation - Time, Tfuel, Dmod, CB   3.000000e+01  3.000000e+02  1.000000e+00  1.200000e+03                      |>0134
+        K-INFINITE =  1.159604
+        K-INFINITE =  1.159698
+        K-INFINITE =  1.159699
+>|$Flux calculation - Time, Tfuel, Dmod, CB   4.000000e+01  3.000000e+02  1.000000e+00  1.200000e+03                      |>0134
+        K-INFINITE =  1.156666
+        K-INFINITE =  1.156760
+        K-INFINITE =  1.156760
+>|$Flux calculation - Time, Tfuel, Dmod, CB   5.000000e+01  3.000000e+02  1.000000e+00  1.200000e+03                      |>0134
+        K-INFINITE =  1.153552
+        K-INFINITE =  1.153645
+        K-INFINITE =  1.153645
+>|$Flux calculation - Time, Tfuel, Dmod, CB   1.000000e+02  3.000000e+02  1.000000e+00  1.200000e+03                      |>0134
+        K-INFINITE =  1.135934
+        K-INFINITE =  1.136007
+        K-INFINITE =  1.136007
+>|$Flux calculation - Time, Tfuel, Dmod, CB   1.500000e+02  3.000000e+02  1.000000e+00  1.200000e+03                      |>0134
+        K-INFINITE =  1.116837
+        K-INFINITE =  1.116899
+        K-INFINITE =  1.116899
+>|$Flux calculation - Time, Tfuel, Dmod, CB   2.000000e+02  3.000000e+02  1.000000e+00  1.200000e+03                      |>0134
+        K-INFINITE =  1.097533
+        K-INFINITE =  1.097584
+        K-INFINITE =  1.097584
+>|$Flux calculation - Time, Tfuel, Dmod, CB   2.500000e+02  3.000000e+02  1.000000e+00  1.200000e+03                      |>0134
+        K-INFINITE =  1.078509
+        K-INFINITE =  1.078548
+        K-INFINITE =  1.078548
+>|$Flux calculation - Time, Tfuel, Dmod, CB   3.000000e+02  3.000000e+02  1.000000e+00  1.200000e+03                      |>0134
+        K-INFINITE =  1.059917
+        K-INFINITE =  1.059943
+        K-INFINITE =  1.059943
+>|$Flux calculation - Time, Tfuel, Dmod, CB   4.000000e+02  3.000000e+02  1.000000e+00  1.200000e+03                      |>0134
+        K-INFINITE =  1.023986
+        K-INFINITE =  1.023964
+        K-INFINITE =  1.023964
+>|$Flux calculation - Time, Tfuel, Dmod, CB   5.000000e+02  3.000000e+02  1.000000e+00  1.200000e+03                      |>0134
+        K-INFINITE =  0.989488
+        K-INFINITE =  0.989436
+        K-INFINITE =  0.989436
+>|$Flux calculation - Time, Tfuel, Dmod, CB   6.000000e+02  3.000000e+02  1.000000e+00  1.200000e+03                      |>0134
+        K-INFINITE =  0.956222
+        K-INFINITE =  0.956141
+        K-INFINITE =  0.956140
+>|$Flux calculation - Time, Tfuel, Dmod, CB   7.000000e+02  3.000000e+02  1.000000e+00  1.200000e+03                      |>0134
+        K-INFINITE =  0.924086
+        K-INFINITE =  0.923972
+        K-INFINITE =  0.923971
+>|$Flux calculation - Time, Tfuel, Dmod, CB   8.500000e+02  3.000000e+02  1.000000e+00  1.200000e+03                      |>0134
+        K-INFINITE =  0.878068
+        K-INFINITE =  0.877886
+        K-INFINITE =  0.877886
+>|$Flux calculation - Time, Tfuel, Dmod, CB   1.000000e+03  3.000000e+02  1.000000e+00  1.200000e+03                      |>0134
+        K-INFINITE =  0.835451
+        K-INFINITE =  0.835222
+        K-INFINITE =  0.835220
+>|$Flux calculation - Time, Tfuel, Dmod, CB   1.150000e+03  3.000000e+02  1.000000e+00  1.200000e+03                      |>0134
+        K-INFINITE =  0.797180
+        K-INFINITE =  0.796907
+        K-INFINITE =  0.796905
+>|$Flux calculation - Time, Tfuel, Dmod, CB   1.300000e+03  3.000000e+02  1.000000e+00  1.200000e+03                      |>0134
+        K-INFINITE =  0.764027
+        K-INFINITE =  0.763714
+        K-INFINITE =  0.763712
+        K-INFINITE =  0.763712
+>|$Flux calculation - Time, Tfuel, Dmod, CB   1.450000e+03  3.000000e+02  1.000000e+00  1.200000e+03                      |>0134
+        K-INFINITE =  0.736427
+        K-INFINITE =  0.736080
+        K-INFINITE =  0.736077
+        K-INFINITE =  0.736077
+>|$Flux calculation - Time, Tfuel, Dmod, CB   1.600000e+03  3.000000e+02  1.000000e+00  1.200000e+03                      |>0134
+        K-INFINITE =  0.714333
+        K-INFINITE =  0.713957
+        K-INFINITE =  0.713954
+        K-INFINITE =  0.713954
+>|$Flux calculation - Time, Tfuel, Dmod, CB   1.800000e+03  3.000000e+02  1.000000e+00  1.200000e+03                      |>0134
+        K-INFINITE =  0.692302
+        K-INFINITE =  0.691890
+        K-INFINITE =  0.691887
+        K-INFINITE =  0.691887
+>|$Flux calculation - Time, Tfuel, Dmod, CB   2.000000e+03  3.000000e+02  1.000000e+00  1.200000e+03                      |>0134
+        K-INFINITE =  0.677202
+        K-INFINITE =  0.676771
+        K-INFINITE =  0.676767
+        K-INFINITE =  0.676767
+>|$Flux calculation - Time, Tfuel, Dmod, CB   2.200000e+03  3.000000e+02  1.000000e+00  1.200000e+03                      |>0134
+        K-INFINITE =  0.667124
+        K-INFINITE =  0.666679
+        K-INFINITE =  0.666675
+        K-INFINITE =  0.666675
+        K-INFINITE =  1.190605
+        K-INFINITE =  1.190939
+        K-INFINITE =  1.190939
+>|$Flux calculation - Time, Tfuel, Dmod, CB   2.500000e+00  9.000000e+02  1.000000e+00  1.200000e+03                      |>0134
+        K-INFINITE =  1.154673
+        K-INFINITE =  1.154732
+        K-INFINITE =  1.154732
+>|$Flux calculation - Time, Tfuel, Dmod, CB   5.000000e+00  9.000000e+02  1.000000e+00  1.200000e+03                      |>0134
+        K-INFINITE =  1.151706
+        K-INFINITE =  1.151800
+        K-INFINITE =  1.151799
+>|$Flux calculation - Time, Tfuel, Dmod, CB   1.000000e+01  9.000000e+02  1.000000e+00  1.200000e+03                      |>0134
+        K-INFINITE =  1.148303
+        K-INFINITE =  1.148395
+        K-INFINITE =  1.148395
+>|$Flux calculation - Time, Tfuel, Dmod, CB   2.000000e+01  9.000000e+02  1.000000e+00  1.200000e+03                      |>0134
+        K-INFINITE =  1.144315
+        K-INFINITE =  1.144405
+        K-INFINITE =  1.144405
+>|$Flux calculation - Time, Tfuel, Dmod, CB   3.000000e+01  9.000000e+02  1.000000e+00  1.200000e+03                      |>0134
+        K-INFINITE =  1.141607
+        K-INFINITE =  1.141697
+        K-INFINITE =  1.141697
+>|$Flux calculation - Time, Tfuel, Dmod, CB   4.000000e+01  9.000000e+02  1.000000e+00  1.200000e+03                      |>0134
+        K-INFINITE =  1.138930
+        K-INFINITE =  1.139019
+        K-INFINITE =  1.139019
+>|$Flux calculation - Time, Tfuel, Dmod, CB   5.000000e+01  9.000000e+02  1.000000e+00  1.200000e+03                      |>0134
+        K-INFINITE =  1.136058
+        K-INFINITE =  1.136146
+        K-INFINITE =  1.136146
+>|$Flux calculation - Time, Tfuel, Dmod, CB   1.000000e+02  9.000000e+02  1.000000e+00  1.200000e+03                      |>0134
+        K-INFINITE =  1.119466
+        K-INFINITE =  1.119536
+        K-INFINITE =  1.119536
+>|$Flux calculation - Time, Tfuel, Dmod, CB   1.500000e+02  9.000000e+02  1.000000e+00  1.200000e+03                      |>0134
+        K-INFINITE =  1.101256
+        K-INFINITE =  1.101313
+        K-INFINITE =  1.101313
+>|$Flux calculation - Time, Tfuel, Dmod, CB   2.000000e+02  9.000000e+02  1.000000e+00  1.200000e+03                      |>0134
+        K-INFINITE =  1.082842
+        K-INFINITE =  1.082887
+        K-INFINITE =  1.082887
+>|$Flux calculation - Time, Tfuel, Dmod, CB   2.500000e+02  9.000000e+02  1.000000e+00  1.200000e+03                      |>0134
+        K-INFINITE =  1.064785
+        K-INFINITE =  1.064818
+        K-INFINITE =  1.064818
+>|$Flux calculation - Time, Tfuel, Dmod, CB   3.000000e+02  9.000000e+02  1.000000e+00  1.200000e+03                      |>0134
+        K-INFINITE =  1.047271
+        K-INFINITE =  1.047291
+        K-INFINITE =  1.047291
+>|$Flux calculation - Time, Tfuel, Dmod, CB   4.000000e+02  9.000000e+02  1.000000e+00  1.200000e+03                      |>0134
+        K-INFINITE =  1.013862
+        K-INFINITE =  1.013834
+        K-INFINITE =  1.013834
+>|$Flux calculation - Time, Tfuel, Dmod, CB   5.000000e+02  9.000000e+02  1.000000e+00  1.200000e+03                      |>0134
+        K-INFINITE =  0.982272
+        K-INFINITE =  0.982215
+        K-INFINITE =  0.982215
+>|$Flux calculation - Time, Tfuel, Dmod, CB   6.000000e+02  9.000000e+02  1.000000e+00  1.200000e+03                      |>0134
+        K-INFINITE =  0.952183
+        K-INFINITE =  0.952097
+        K-INFINITE =  0.952096
+>|$Flux calculation - Time, Tfuel, Dmod, CB   7.000000e+02  9.000000e+02  1.000000e+00  1.200000e+03                      |>0134
+        K-INFINITE =  0.923390
+        K-INFINITE =  0.923274
+        K-INFINITE =  0.923273
+>|$Flux calculation - Time, Tfuel, Dmod, CB   8.500000e+02  9.000000e+02  1.000000e+00  1.200000e+03                      |>0134
+        K-INFINITE =  0.882469
+        K-INFINITE =  0.882290
+        K-INFINITE =  0.882289
+>|$Flux calculation - Time, Tfuel, Dmod, CB   1.000000e+03  9.000000e+02  1.000000e+00  1.200000e+03                      |>0134
+        K-INFINITE =  0.844667
+        K-INFINITE =  0.844444
+        K-INFINITE =  0.844443
+>|$Flux calculation - Time, Tfuel, Dmod, CB   1.150000e+03  9.000000e+02  1.000000e+00  1.200000e+03                      |>0134
+        K-INFINITE =  0.810540
+        K-INFINITE =  0.810276
+        K-INFINITE =  0.810275
+>|$Flux calculation - Time, Tfuel, Dmod, CB   1.300000e+03  9.000000e+02  1.000000e+00  1.200000e+03                      |>0134
+        K-INFINITE =  0.780546
+        K-INFINITE =  0.780244
+        K-INFINITE =  0.780242
+        K-INFINITE =  0.780242
+>|$Flux calculation - Time, Tfuel, Dmod, CB   1.450000e+03  9.000000e+02  1.000000e+00  1.200000e+03                      |>0134
+        K-INFINITE =  0.754966
+        K-INFINITE =  0.754630
+        K-INFINITE =  0.754629
+        K-INFINITE =  0.754629
+>|$Flux calculation - Time, Tfuel, Dmod, CB   1.600000e+03  9.000000e+02  1.000000e+00  1.200000e+03                      |>0134
+        K-INFINITE =  0.733802
+        K-INFINITE =  0.733438
+        K-INFINITE =  0.733436
+        K-INFINITE =  0.733436
+>|$Flux calculation - Time, Tfuel, Dmod, CB   1.800000e+03  9.000000e+02  1.000000e+00  1.200000e+03                      |>0134
+        K-INFINITE =  0.711752
+        K-INFINITE =  0.711352
+        K-INFINITE =  0.711348
+        K-INFINITE =  0.711348
+>|$Flux calculation - Time, Tfuel, Dmod, CB   2.000000e+03  9.000000e+02  1.000000e+00  1.200000e+03                      |>0134
+        K-INFINITE =  0.695769
+        K-INFINITE =  0.695346
+        K-INFINITE =  0.695343
+        K-INFINITE =  0.695343
+>|$Flux calculation - Time, Tfuel, Dmod, CB   2.200000e+03  9.000000e+02  1.000000e+00  1.200000e+03                      |>0134
+        K-INFINITE =  0.684511
+        K-INFINITE =  0.684073
+        K-INFINITE =  0.684069
+        K-INFINITE =  0.684069
+        K-INFINITE =  1.176393
+        K-INFINITE =  1.176711
+        K-INFINITE =  1.176710
+>|$Flux calculation - Time, Tfuel, Dmod, CB   2.500000e+00  1.500000e+03  1.000000e+00  1.200000e+03                      |>0134
+        K-INFINITE =  1.141032
+        K-INFINITE =  1.141087
+        K-INFINITE =  1.141087
+>|$Flux calculation - Time, Tfuel, Dmod, CB   5.000000e+00  1.500000e+03  1.000000e+00  1.200000e+03                      |>0134
+        K-INFINITE =  1.138145
+        K-INFINITE =  1.138235
+        K-INFINITE =  1.138234
+>|$Flux calculation - Time, Tfuel, Dmod, CB   1.000000e+01  1.500000e+03  1.000000e+00  1.200000e+03                      |>0134
+        K-INFINITE =  1.134887
+        K-INFINITE =  1.134975
+        K-INFINITE =  1.134975
+>|$Flux calculation - Time, Tfuel, Dmod, CB   2.000000e+01  1.500000e+03  1.000000e+00  1.200000e+03                      |>0134
+        K-INFINITE =  1.131149
+        K-INFINITE =  1.131235
+        K-INFINITE =  1.131235
+>|$Flux calculation - Time, Tfuel, Dmod, CB   3.000000e+01  1.500000e+03  1.000000e+00  1.200000e+03                      |>0134
+        K-INFINITE =  1.128651
+        K-INFINITE =  1.128737
+        K-INFINITE =  1.128738
+>|$Flux calculation - Time, Tfuel, Dmod, CB   4.000000e+01  1.500000e+03  1.000000e+00  1.200000e+03                      |>0134
+        K-INFINITE =  1.126164
+        K-INFINITE =  1.126249
+        K-INFINITE =  1.126249
+>|$Flux calculation - Time, Tfuel, Dmod, CB   5.000000e+01  1.500000e+03  1.000000e+00  1.200000e+03                      |>0134
+        K-INFINITE =  1.123468
+        K-INFINITE =  1.123551
+        K-INFINITE =  1.123552
+>|$Flux calculation - Time, Tfuel, Dmod, CB   1.000000e+02  1.500000e+03  1.000000e+00  1.200000e+03                      |>0134
+        K-INFINITE =  1.107608
+        K-INFINITE =  1.107673
+        K-INFINITE =  1.107673
+>|$Flux calculation - Time, Tfuel, Dmod, CB   1.500000e+02  1.500000e+03  1.000000e+00  1.200000e+03                      |>0134
+        K-INFINITE =  1.090024
+        K-INFINITE =  1.090077
+        K-INFINITE =  1.090077
+>|$Flux calculation - Time, Tfuel, Dmod, CB   2.000000e+02  1.500000e+03  1.000000e+00  1.200000e+03                      |>0134
+        K-INFINITE =  1.072231
+        K-INFINITE =  1.072271
+        K-INFINITE =  1.072271
+>|$Flux calculation - Time, Tfuel, Dmod, CB   2.500000e+02  1.500000e+03  1.000000e+00  1.200000e+03                      |>0134
+        K-INFINITE =  1.054839
+        K-INFINITE =  1.054866
+        K-INFINITE =  1.054866
+>|$Flux calculation - Time, Tfuel, Dmod, CB   3.000000e+02  1.500000e+03  1.000000e+00  1.200000e+03                      |>0134
+        K-INFINITE =  1.038052
+        K-INFINITE =  1.038066
+        K-INFINITE =  1.038066
+>|$Flux calculation - Time, Tfuel, Dmod, CB   4.000000e+02  1.500000e+03  1.000000e+00  1.200000e+03                      |>0134
+        K-INFINITE =  1.006319
+        K-INFINITE =  1.006285
+        K-INFINITE =  1.006285
+>|$Flux calculation - Time, Tfuel, Dmod, CB   5.000000e+02  1.500000e+03  1.000000e+00  1.200000e+03                      |>0134
+        K-INFINITE =  0.976651
+        K-INFINITE =  0.976590
+        K-INFINITE =  0.976590
+>|$Flux calculation - Time, Tfuel, Dmod, CB   6.000000e+02  1.500000e+03  1.000000e+00  1.200000e+03                      |>0134
+        K-INFINITE =  0.948664
+        K-INFINITE =  0.948574
+        K-INFINITE =  0.948574
+>|$Flux calculation - Time, Tfuel, Dmod, CB   7.000000e+02  1.500000e+03  1.000000e+00  1.200000e+03                      |>0134
+        K-INFINITE =  0.922092
+        K-INFINITE =  0.921973
+        K-INFINITE =  0.921973
+>|$Flux calculation - Time, Tfuel, Dmod, CB   8.500000e+02  1.500000e+03  1.000000e+00  1.200000e+03                      |>0134
+        K-INFINITE =  0.884581
+        K-INFINITE =  0.884402
+        K-INFINITE =  0.884402
+>|$Flux calculation - Time, Tfuel, Dmod, CB   1.000000e+03  1.500000e+03  1.000000e+00  1.200000e+03                      |>0134
+        K-INFINITE =  0.850042
+        K-INFINITE =  0.849823
+        K-INFINITE =  0.849822
+>|$Flux calculation - Time, Tfuel, Dmod, CB   1.150000e+03  1.500000e+03  1.000000e+00  1.200000e+03                      |>0134
+        K-INFINITE =  0.818795
+        K-INFINITE =  0.818537
+        K-INFINITE =  0.818535
+>|$Flux calculation - Time, Tfuel, Dmod, CB   1.300000e+03  1.500000e+03  1.000000e+00  1.200000e+03                      |>0134
+        K-INFINITE =  0.791107
+        K-INFINITE =  0.790812
+        K-INFINITE =  0.790810
+>|$Flux calculation - Time, Tfuel, Dmod, CB   1.450000e+03  1.500000e+03  1.000000e+00  1.200000e+03                      |>0134
+        K-INFINITE =  0.767153
+        K-INFINITE =  0.766826
+        K-INFINITE =  0.766824
+        K-INFINITE =  0.766824
+>|$Flux calculation - Time, Tfuel, Dmod, CB   1.600000e+03  1.500000e+03  1.000000e+00  1.200000e+03                      |>0134
+        K-INFINITE =  0.746934
+        K-INFINITE =  0.746579
+        K-INFINITE =  0.746577
+        K-INFINITE =  0.746577
+>|$Flux calculation - Time, Tfuel, Dmod, CB   1.800000e+03  1.500000e+03  1.000000e+00  1.200000e+03                      |>0134
+        K-INFINITE =  0.725284
+        K-INFINITE =  0.724891
+        K-INFINITE =  0.724889
+        K-INFINITE =  0.724888
+>|$Flux calculation - Time, Tfuel, Dmod, CB   2.000000e+03  1.500000e+03  1.000000e+00  1.200000e+03                      |>0134
+        K-INFINITE =  0.709006
+        K-INFINITE =  0.708591
+        K-INFINITE =  0.708588
+        K-INFINITE =  0.708588
+>|$Flux calculation - Time, Tfuel, Dmod, CB   2.200000e+03  1.500000e+03  1.000000e+00  1.200000e+03                      |>0134
+        K-INFINITE =  0.697102
+        K-INFINITE =  0.696670
+        K-INFINITE =  0.696666
+        K-INFINITE =  0.696666
+        K-INFINITE =  1.112413
+        K-INFINITE =  1.112575
+        K-INFINITE =  1.112575
+>|$Flux calculation - Time, Tfuel, Dmod, CB   2.500000e+00  3.000000e+02  7.000000e-01  2.400000e+03                      |>0134
+        K-INFINITE =  1.080738
+        K-INFINITE =  1.080754
+        K-INFINITE =  1.080754
+>|$Flux calculation - Time, Tfuel, Dmod, CB   5.000000e+00  3.000000e+02  7.000000e-01  2.400000e+03                      |>0134
+        K-INFINITE =  1.078042
+        K-INFINITE =  1.078083
+        K-INFINITE =  1.078083
+>|$Flux calculation - Time, Tfuel, Dmod, CB   1.000000e+01  3.000000e+02  7.000000e-01  2.400000e+03                      |>0134
+        K-INFINITE =  1.075344
+        K-INFINITE =  1.075384
+        K-INFINITE =  1.075384
+>|$Flux calculation - Time, Tfuel, Dmod, CB   2.000000e+01  3.000000e+02  7.000000e-01  2.400000e+03                      |>0134
+        K-INFINITE =  1.072171
+        K-INFINITE =  1.072210
+        K-INFINITE =  1.072210
+>|$Flux calculation - Time, Tfuel, Dmod, CB   3.000000e+01  3.000000e+02  7.000000e-01  2.400000e+03                      |>0134
+        K-INFINITE =  1.070023
+        K-INFINITE =  1.070062
+        K-INFINITE =  1.070062
+>|$Flux calculation - Time, Tfuel, Dmod, CB   4.000000e+01  3.000000e+02  7.000000e-01  2.400000e+03                      |>0134
+        K-INFINITE =  1.067834
+        K-INFINITE =  1.067872
+        K-INFINITE =  1.067872
+>|$Flux calculation - Time, Tfuel, Dmod, CB   5.000000e+01  3.000000e+02  7.000000e-01  2.400000e+03                      |>0134
+        K-INFINITE =  1.065395
+        K-INFINITE =  1.065432
+        K-INFINITE =  1.065432
+>|$Flux calculation - Time, Tfuel, Dmod, CB   1.000000e+02  3.000000e+02  7.000000e-01  2.400000e+03                      |>0134
+        K-INFINITE =  1.050648
+        K-INFINITE =  1.050668
+        K-INFINITE =  1.050668
+>|$Flux calculation - Time, Tfuel, Dmod, CB   1.500000e+02  3.000000e+02  7.000000e-01  2.400000e+03                      |>0134
+        K-INFINITE =  1.034490
+        K-INFINITE =  1.034499
+        K-INFINITE =  1.034498
+>|$Flux calculation - Time, Tfuel, Dmod, CB   2.000000e+02  3.000000e+02  7.000000e-01  2.400000e+03                      |>0134
+        K-INFINITE =  1.018492
+        K-INFINITE =  1.018489
+        K-INFINITE =  1.018489
+>|$Flux calculation - Time, Tfuel, Dmod, CB   2.500000e+02  3.000000e+02  7.000000e-01  2.400000e+03                      |>0134
+        K-INFINITE =  1.003131
+        K-INFINITE =  1.003117
+        K-INFINITE =  1.003117
+>|$Flux calculation - Time, Tfuel, Dmod, CB   3.000000e+02  3.000000e+02  7.000000e-01  2.400000e+03                      |>0134
+        K-INFINITE =  0.988493
+        K-INFINITE =  0.988469
+        K-INFINITE =  0.988469
+>|$Flux calculation - Time, Tfuel, Dmod, CB   4.000000e+02  3.000000e+02  7.000000e-01  2.400000e+03                      |>0134
+        K-INFINITE =  0.961112
+        K-INFINITE =  0.961051
+        K-INFINITE =  0.961051
+>|$Flux calculation - Time, Tfuel, Dmod, CB   5.000000e+02  3.000000e+02  7.000000e-01  2.400000e+03                      |>0134
+        K-INFINITE =  0.935890
+        K-INFINITE =  0.935808
+        K-INFINITE =  0.935808
+>|$Flux calculation - Time, Tfuel, Dmod, CB   6.000000e+02  3.000000e+02  7.000000e-01  2.400000e+03                      |>0134
+        K-INFINITE =  0.912495
+        K-INFINITE =  0.912392
+        K-INFINITE =  0.912392
+>|$Flux calculation - Time, Tfuel, Dmod, CB   7.000000e+02  3.000000e+02  7.000000e-01  2.400000e+03                      |>0134
+        K-INFINITE =  0.890660
+        K-INFINITE =  0.890536
+        K-INFINITE =  0.890535
+>|$Flux calculation - Time, Tfuel, Dmod, CB   8.500000e+02  3.000000e+02  7.000000e-01  2.400000e+03                      |>0134
+        K-INFINITE =  0.860431
+        K-INFINITE =  0.860264
+        K-INFINITE =  0.860263
+>|$Flux calculation - Time, Tfuel, Dmod, CB   1.000000e+03  3.000000e+02  7.000000e-01  2.400000e+03                      |>0134
+        K-INFINITE =  0.833256
+        K-INFINITE =  0.833060
+        K-INFINITE =  0.833059
+>|$Flux calculation - Time, Tfuel, Dmod, CB   1.150000e+03  3.000000e+02  7.000000e-01  2.400000e+03                      |>0134
+        K-INFINITE =  0.809143
+        K-INFINITE =  0.808920
+        K-INFINITE =  0.808919
+>|$Flux calculation - Time, Tfuel, Dmod, CB   1.300000e+03  3.000000e+02  7.000000e-01  2.400000e+03                      |>0134
+        K-INFINITE =  0.787998
+        K-INFINITE =  0.787749
+        K-INFINITE =  0.787748
+>|$Flux calculation - Time, Tfuel, Dmod, CB   1.450000e+03  3.000000e+02  7.000000e-01  2.400000e+03                      |>0134
+        K-INFINITE =  0.769690
+        K-INFINITE =  0.769419
+        K-INFINITE =  0.769418
+>|$Flux calculation - Time, Tfuel, Dmod, CB   1.600000e+03  3.000000e+02  7.000000e-01  2.400000e+03                      |>0134
+        K-INFINITE =  0.754041
+        K-INFINITE =  0.753751
+        K-INFINITE =  0.753750
+>|$Flux calculation - Time, Tfuel, Dmod, CB   1.800000e+03  3.000000e+02  7.000000e-01  2.400000e+03                      |>0134
+        K-INFINITE =  0.736845
+        K-INFINITE =  0.736527
+        K-INFINITE =  0.736526
+        K-INFINITE =  0.736525
+>|$Flux calculation - Time, Tfuel, Dmod, CB   2.000000e+03  3.000000e+02  7.000000e-01  2.400000e+03                      |>0134
+        K-INFINITE =  0.723317
+        K-INFINITE =  0.722982
+        K-INFINITE =  0.722980
+        K-INFINITE =  0.722980
+>|$Flux calculation - Time, Tfuel, Dmod, CB   2.200000e+03  3.000000e+02  7.000000e-01  2.400000e+03                      |>0134
+        K-INFINITE =  0.712827
+        K-INFINITE =  0.712478
+        K-INFINITE =  0.712476
+        K-INFINITE =  0.712476
+        K-INFINITE =  1.090445
+        K-INFINITE =  1.090580
+        K-INFINITE =  1.090580
+>|$Flux calculation - Time, Tfuel, Dmod, CB   2.500000e+00  9.000000e+02  7.000000e-01  2.400000e+03                      |>0134
+        K-INFINITE =  1.059585
+        K-INFINITE =  1.059591
+        K-INFINITE =  1.059591
+>|$Flux calculation - Time, Tfuel, Dmod, CB   5.000000e+00  9.000000e+02  7.000000e-01  2.400000e+03                      |>0134
+        K-INFINITE =  1.057015
+        K-INFINITE =  1.057048
+        K-INFINITE =  1.057048
+>|$Flux calculation - Time, Tfuel, Dmod, CB   1.000000e+01  9.000000e+02  7.000000e-01  2.400000e+03                      |>0134
+        K-INFINITE =  1.054554
+        K-INFINITE =  1.054586
+        K-INFINITE =  1.054586
+>|$Flux calculation - Time, Tfuel, Dmod, CB   2.000000e+01  9.000000e+02  7.000000e-01  2.400000e+03                      |>0134
+        K-INFINITE =  1.051800
+        K-INFINITE =  1.051830
+        K-INFINITE =  1.051830
+>|$Flux calculation - Time, Tfuel, Dmod, CB   3.000000e+01  9.000000e+02  7.000000e-01  2.400000e+03                      |>0134
+        K-INFINITE =  1.050001
+        K-INFINITE =  1.050031
+        K-INFINITE =  1.050031
+>|$Flux calculation - Time, Tfuel, Dmod, CB   4.000000e+01  9.000000e+02  7.000000e-01  2.400000e+03                      |>0134
+        K-INFINITE =  1.048126
+        K-INFINITE =  1.048155
+        K-INFINITE =  1.048155
+>|$Flux calculation - Time, Tfuel, Dmod, CB   5.000000e+01  9.000000e+02  7.000000e-01  2.400000e+03                      |>0134
+        K-INFINITE =  1.045974
+        K-INFINITE =  1.046002
+        K-INFINITE =  1.046002
+>|$Flux calculation - Time, Tfuel, Dmod, CB   1.000000e+02  9.000000e+02  7.000000e-01  2.400000e+03                      |>0134
+        K-INFINITE =  1.032399
+        K-INFINITE =  1.032409
+        K-INFINITE =  1.032409
+>|$Flux calculation - Time, Tfuel, Dmod, CB   1.500000e+02  9.000000e+02  7.000000e-01  2.400000e+03                      |>0134
+        K-INFINITE =  1.017230
+        K-INFINITE =  1.017228
+        K-INFINITE =  1.017228
+>|$Flux calculation - Time, Tfuel, Dmod, CB   2.000000e+02  9.000000e+02  7.000000e-01  2.400000e+03                      |>0134
+        K-INFINITE =  1.002212
+        K-INFINITE =  1.002199
+        K-INFINITE =  1.002198
+>|$Flux calculation - Time, Tfuel, Dmod, CB   2.500000e+02  9.000000e+02  7.000000e-01  2.400000e+03                      |>0134
+        K-INFINITE =  0.987893
+        K-INFINITE =  0.987868
+        K-INFINITE =  0.987868
+>|$Flux calculation - Time, Tfuel, Dmod, CB   3.000000e+02  9.000000e+02  7.000000e-01  2.400000e+03                      |>0134
+        K-INFINITE =  0.974376
+        K-INFINITE =  0.974341
+        K-INFINITE =  0.974341
+>|$Flux calculation - Time, Tfuel, Dmod, CB   4.000000e+02  9.000000e+02  7.000000e-01  2.400000e+03                      |>0134
+        K-INFINITE =  0.949470
+        K-INFINITE =  0.949399
+        K-INFINITE =  0.949399
+>|$Flux calculation - Time, Tfuel, Dmod, CB   5.000000e+02  9.000000e+02  7.000000e-01  2.400000e+03                      |>0134
+        K-INFINITE =  0.926897
+        K-INFINITE =  0.926806
+        K-INFINITE =  0.926806
+>|$Flux calculation - Time, Tfuel, Dmod, CB   6.000000e+02  9.000000e+02  7.000000e-01  2.400000e+03                      |>0134
+        K-INFINITE =  0.906203
+        K-INFINITE =  0.906092
+        K-INFINITE =  0.906092
+>|$Flux calculation - Time, Tfuel, Dmod, CB   7.000000e+02  9.000000e+02  7.000000e-01  2.400000e+03                      |>0134
+        K-INFINITE =  0.887054
+        K-INFINITE =  0.886923
+        K-INFINITE =  0.886923
+>|$Flux calculation - Time, Tfuel, Dmod, CB   8.500000e+02  9.000000e+02  7.000000e-01  2.400000e+03                      |>0134
+        K-INFINITE =  0.860720
+        K-INFINITE =  0.860549
+        K-INFINITE =  0.860549
+>|$Flux calculation - Time, Tfuel, Dmod, CB   1.000000e+03  9.000000e+02  7.000000e-01  2.400000e+03                      |>0134
+        K-INFINITE =  0.837131
+        K-INFINITE =  0.836933
+        K-INFINITE =  0.836932
+>|$Flux calculation - Time, Tfuel, Dmod, CB   1.150000e+03  9.000000e+02  7.000000e-01  2.400000e+03                      |>0134
+        K-INFINITE =  0.816179
+        K-INFINITE =  0.815957
+        K-INFINITE =  0.815956
+>|$Flux calculation - Time, Tfuel, Dmod, CB   1.300000e+03  9.000000e+02  7.000000e-01  2.400000e+03                      |>0134
+        K-INFINITE =  0.797704
+        K-INFINITE =  0.797460
+        K-INFINITE =  0.797458
+>|$Flux calculation - Time, Tfuel, Dmod, CB   1.450000e+03  9.000000e+02  7.000000e-01  2.400000e+03                      |>0134
+        K-INFINITE =  0.781552
+        K-INFINITE =  0.781287
+        K-INFINITE =  0.781285
+>|$Flux calculation - Time, Tfuel, Dmod, CB   1.600000e+03  9.000000e+02  7.000000e-01  2.400000e+03                      |>0134
+        K-INFINITE =  0.767554
+        K-INFINITE =  0.767270
+        K-INFINITE =  0.767268
+>|$Flux calculation - Time, Tfuel, Dmod, CB   1.800000e+03  9.000000e+02  7.000000e-01  2.400000e+03                      |>0134
+        K-INFINITE =  0.751858
+        K-INFINITE =  0.751547
+        K-INFINITE =  0.751545
+>|$Flux calculation - Time, Tfuel, Dmod, CB   2.000000e+03  9.000000e+02  7.000000e-01  2.400000e+03                      |>0134
+        K-INFINITE =  0.739162
+        K-INFINITE =  0.738834
+        K-INFINITE =  0.738832
+        K-INFINITE =  0.738832
+>|$Flux calculation - Time, Tfuel, Dmod, CB   2.200000e+03  9.000000e+02  7.000000e-01  2.400000e+03                      |>0134
+        K-INFINITE =  0.729001
+        K-INFINITE =  0.728659
+        K-INFINITE =  0.728657
+        K-INFINITE =  0.728657
+        K-INFINITE =  1.074894
+        K-INFINITE =  1.075007
+        K-INFINITE =  1.075008
+>|$Flux calculation - Time, Tfuel, Dmod, CB   2.500000e+00  1.500000e+03  7.000000e-01  2.400000e+03                      |>0134
+        K-INFINITE =  1.044622
+        K-INFINITE =  1.044620
+        K-INFINITE =  1.044620
+>|$Flux calculation - Time, Tfuel, Dmod, CB   5.000000e+00  1.500000e+03  7.000000e-01  2.400000e+03                      |>0134
+        K-INFINITE =  1.042149
+        K-INFINITE =  1.042174
+        K-INFINITE =  1.042174
+>|$Flux calculation - Time, Tfuel, Dmod, CB   1.000000e+01  1.500000e+03  7.000000e-01  2.400000e+03                      |>0134
+        K-INFINITE =  1.039864
+        K-INFINITE =  1.039887
+        K-INFINITE =  1.039888
+>|$Flux calculation - Time, Tfuel, Dmod, CB   2.000000e+01  1.500000e+03  7.000000e-01  2.400000e+03                      |>0134
+        K-INFINITE =  1.037416
+        K-INFINITE =  1.037438
+        K-INFINITE =  1.037439
+>|$Flux calculation - Time, Tfuel, Dmod, CB   3.000000e+01  1.500000e+03  7.000000e-01  2.400000e+03                      |>0134
+        K-INFINITE =  1.035872
+        K-INFINITE =  1.035894
+        K-INFINITE =  1.035894
+>|$Flux calculation - Time, Tfuel, Dmod, CB   4.000000e+01  1.500000e+03  7.000000e-01  2.400000e+03                      |>0134
+        K-INFINITE =  1.034222
+        K-INFINITE =  1.034243
+        K-INFINITE =  1.034243
+>|$Flux calculation - Time, Tfuel, Dmod, CB   5.000000e+01  1.500000e+03  7.000000e-01  2.400000e+03                      |>0134
+        K-INFINITE =  1.032275
+        K-INFINITE =  1.032295
+        K-INFINITE =  1.032295
+>|$Flux calculation - Time, Tfuel, Dmod, CB   1.000000e+02  1.500000e+03  7.000000e-01  2.400000e+03                      |>0134
+        K-INFINITE =  1.019521
+        K-INFINITE =  1.019523
+        K-INFINITE =  1.019523
+>|$Flux calculation - Time, Tfuel, Dmod, CB   1.500000e+02  1.500000e+03  7.000000e-01  2.400000e+03                      |>0134
+        K-INFINITE =  1.005032
+        K-INFINITE =  1.005021
+        K-INFINITE =  1.005021
+>|$Flux calculation - Time, Tfuel, Dmod, CB   2.000000e+02  1.500000e+03  7.000000e-01  2.400000e+03                      |>0134
+        K-INFINITE =  0.990672
+        K-INFINITE =  0.990649
+        K-INFINITE =  0.990649
+>|$Flux calculation - Time, Tfuel, Dmod, CB   2.500000e+02  1.500000e+03  7.000000e-01  2.400000e+03                      |>0134
+        K-INFINITE =  0.977034
+        K-INFINITE =  0.977001
+        K-INFINITE =  0.977001
+>|$Flux calculation - Time, Tfuel, Dmod, CB   3.000000e+02  1.500000e+03  7.000000e-01  2.400000e+03                      |>0134
+        K-INFINITE =  0.964240
+        K-INFINITE =  0.964196
+        K-INFINITE =  0.964196
+>|$Flux calculation - Time, Tfuel, Dmod, CB   4.000000e+02  1.500000e+03  7.000000e-01  2.400000e+03                      |>0134
+        K-INFINITE =  0.940914
+        K-INFINITE =  0.940835
+        K-INFINITE =  0.940834
+>|$Flux calculation - Time, Tfuel, Dmod, CB   5.000000e+02  1.500000e+03  7.000000e-01  2.400000e+03                      |>0134
+        K-INFINITE =  0.920033
+        K-INFINITE =  0.919934
+        K-INFINITE =  0.919933
+>|$Flux calculation - Time, Tfuel, Dmod, CB   6.000000e+02  1.500000e+03  7.000000e-01  2.400000e+03                      |>0134
+        K-INFINITE =  0.901067
+        K-INFINITE =  0.900949
+        K-INFINITE =  0.900949
+>|$Flux calculation - Time, Tfuel, Dmod, CB   7.000000e+02  1.500000e+03  7.000000e-01  2.400000e+03                      |>0134
+        K-INFINITE =  0.883640
+        K-INFINITE =  0.883504
+        K-INFINITE =  0.883503
+>|$Flux calculation - Time, Tfuel, Dmod, CB   8.500000e+02  1.500000e+03  7.000000e-01  2.400000e+03                      |>0134
+        K-INFINITE =  0.859817
+        K-INFINITE =  0.859642
+        K-INFINITE =  0.859641
+>|$Flux calculation - Time, Tfuel, Dmod, CB   1.000000e+03  1.500000e+03  7.000000e-01  2.400000e+03                      |>0134
+        K-INFINITE =  0.838547
+        K-INFINITE =  0.838347
+        K-INFINITE =  0.838347
+>|$Flux calculation - Time, Tfuel, Dmod, CB   1.150000e+03  1.500000e+03  7.000000e-01  2.400000e+03                      |>0134
+        K-INFINITE =  0.819648
+        K-INFINITE =  0.819426
+        K-INFINITE =  0.819425
+>|$Flux calculation - Time, Tfuel, Dmod, CB   1.300000e+03  1.500000e+03  7.000000e-01  2.400000e+03                      |>0134
+        K-INFINITE =  0.802925
+        K-INFINITE =  0.802681
+        K-INFINITE =  0.802680
+>|$Flux calculation - Time, Tfuel, Dmod, CB   1.450000e+03  1.500000e+03  7.000000e-01  2.400000e+03                      |>0134
+        K-INFINITE =  0.788213
+        K-INFINITE =  0.787950
+        K-INFINITE =  0.787949
+>|$Flux calculation - Time, Tfuel, Dmod, CB   1.600000e+03  1.500000e+03  7.000000e-01  2.400000e+03                      |>0134
+        K-INFINITE =  0.775352
+        K-INFINITE =  0.775071
+        K-INFINITE =  0.775070
+>|$Flux calculation - Time, Tfuel, Dmod, CB   1.800000e+03  1.500000e+03  7.000000e-01  2.400000e+03                      |>0134
+        K-INFINITE =  0.760754
+        K-INFINITE =  0.760448
+        K-INFINITE =  0.760446
+>|$Flux calculation - Time, Tfuel, Dmod, CB   2.000000e+03  1.500000e+03  7.000000e-01  2.400000e+03                      |>0134
+        K-INFINITE =  0.748748
+        K-INFINITE =  0.748425
+        K-INFINITE =  0.748423
+>|$Flux calculation - Time, Tfuel, Dmod, CB   2.200000e+03  1.500000e+03  7.000000e-01  2.400000e+03                      |>0134
+        K-INFINITE =  0.738953
+        K-INFINITE =  0.738617
+        K-INFINITE =  0.738615
+        K-INFINITE =  0.738615
+        K-INFINITE =  1.075798
+        K-INFINITE =  1.075891
+        K-INFINITE =  1.075891
+>|$Flux calculation - Time, Tfuel, Dmod, CB   2.500000e+00  3.000000e+02  1.000000e+00  2.400000e+03                      |>0134
+        K-INFINITE =  1.046265
+        K-INFINITE =  1.046263
+        K-INFINITE =  1.046263
+>|$Flux calculation - Time, Tfuel, Dmod, CB   5.000000e+00  3.000000e+02  1.000000e+00  2.400000e+03                      |>0134
+        K-INFINITE =  1.043824
+        K-INFINITE =  1.043846
+        K-INFINITE =  1.043846
+>|$Flux calculation - Time, Tfuel, Dmod, CB   1.000000e+01  3.000000e+02  1.000000e+00  2.400000e+03                      |>0134
+        K-INFINITE =  1.041212
+        K-INFINITE =  1.041232
+        K-INFINITE =  1.041232
+>|$Flux calculation - Time, Tfuel, Dmod, CB   2.000000e+01  3.000000e+02  1.000000e+00  2.400000e+03                      |>0134
+        K-INFINITE =  1.038368
+        K-INFINITE =  1.038387
+        K-INFINITE =  1.038387
+>|$Flux calculation - Time, Tfuel, Dmod, CB   3.000000e+01  3.000000e+02  1.000000e+00  2.400000e+03                      |>0134
+        K-INFINITE =  1.036522
+        K-INFINITE =  1.036541
+        K-INFINITE =  1.036541
+>|$Flux calculation - Time, Tfuel, Dmod, CB   4.000000e+01  3.000000e+02  1.000000e+00  2.400000e+03                      |>0134
+        K-INFINITE =  1.034638
+        K-INFINITE =  1.034656
+        K-INFINITE =  1.034656
+>|$Flux calculation - Time, Tfuel, Dmod, CB   5.000000e+01  3.000000e+02  1.000000e+00  2.400000e+03                      |>0134
+        K-INFINITE =  1.032534
+        K-INFINITE =  1.032551
+        K-INFINITE =  1.032551
+>|$Flux calculation - Time, Tfuel, Dmod, CB   1.000000e+02  3.000000e+02  1.000000e+00  2.400000e+03                      |>0134
+        K-INFINITE =  1.019542
+        K-INFINITE =  1.019544
+        K-INFINITE =  1.019545
+>|$Flux calculation - Time, Tfuel, Dmod, CB   1.500000e+02  3.000000e+02  1.000000e+00  2.400000e+03                      |>0134
+        K-INFINITE =  1.004578
+        K-INFINITE =  1.004568
+        K-INFINITE =  1.004568
+>|$Flux calculation - Time, Tfuel, Dmod, CB   2.000000e+02  3.000000e+02  1.000000e+00  2.400000e+03                      |>0134
+        K-INFINITE =  0.989049
+        K-INFINITE =  0.989026
+        K-INFINITE =  0.989027
+>|$Flux calculation - Time, Tfuel, Dmod, CB   2.500000e+02  3.000000e+02  1.000000e+00  2.400000e+03                      |>0134
+        K-INFINITE =  0.973526
+        K-INFINITE =  0.973492
+        K-INFINITE =  0.973492
+>|$Flux calculation - Time, Tfuel, Dmod, CB   3.000000e+02  3.000000e+02  1.000000e+00  2.400000e+03                      |>0134
+        K-INFINITE =  0.958224
+        K-INFINITE =  0.958176
+        K-INFINITE =  0.958176
+>|$Flux calculation - Time, Tfuel, Dmod, CB   4.000000e+02  3.000000e+02  1.000000e+00  2.400000e+03                      |>0134
+        K-INFINITE =  0.928424
+        K-INFINITE =  0.928334
+        K-INFINITE =  0.928334
+>|$Flux calculation - Time, Tfuel, Dmod, CB   5.000000e+02  3.000000e+02  1.000000e+00  2.400000e+03                      |>0134
+        K-INFINITE =  0.899687
+        K-INFINITE =  0.899570
+        K-INFINITE =  0.899570
+>|$Flux calculation - Time, Tfuel, Dmod, CB   6.000000e+02  3.000000e+02  1.000000e+00  2.400000e+03                      |>0134
+        K-INFINITE =  0.871995
+        K-INFINITE =  0.871850
+        K-INFINITE =  0.871849
+>|$Flux calculation - Time, Tfuel, Dmod, CB   7.000000e+02  3.000000e+02  1.000000e+00  2.400000e+03                      |>0134
+        K-INFINITE =  0.845342
+        K-INFINITE =  0.845167
+        K-INFINITE =  0.845166
+>|$Flux calculation - Time, Tfuel, Dmod, CB   8.500000e+02  3.000000e+02  1.000000e+00  2.400000e+03                      |>0134
+        K-INFINITE =  0.807404
+        K-INFINITE =  0.807173
+        K-INFINITE =  0.807172
+>|$Flux calculation - Time, Tfuel, Dmod, CB   1.000000e+03  3.000000e+02  1.000000e+00  2.400000e+03                      |>0134
+        K-INFINITE =  0.772527
+        K-INFINITE =  0.772254
+        K-INFINITE =  0.772252
+        K-INFINITE =  0.772252
+>|$Flux calculation - Time, Tfuel, Dmod, CB   1.150000e+03  3.000000e+02  1.000000e+00  2.400000e+03                      |>0134
+        K-INFINITE =  0.741335
+        K-INFINITE =  0.741023
+        K-INFINITE =  0.741020
+        K-INFINITE =  0.741021
+>|$Flux calculation - Time, Tfuel, Dmod, CB   1.300000e+03  3.000000e+02  1.000000e+00  2.400000e+03                      |>0134
+        K-INFINITE =  0.714235
+        K-INFINITE =  0.713888
+        K-INFINITE =  0.713885
+        K-INFINITE =  0.713885
+>|$Flux calculation - Time, Tfuel, Dmod, CB   1.450000e+03  3.000000e+02  1.000000e+00  2.400000e+03                      |>0134
+        K-INFINITE =  0.691407
+        K-INFINITE =  0.691029
+        K-INFINITE =  0.691026
+        K-INFINITE =  0.691026
+>|$Flux calculation - Time, Tfuel, Dmod, CB   1.600000e+03  3.000000e+02  1.000000e+00  2.400000e+03                      |>0134
+        K-INFINITE =  0.672749
+        K-INFINITE =  0.672346
+        K-INFINITE =  0.672342
+        K-INFINITE =  0.672342
+>|$Flux calculation - Time, Tfuel, Dmod, CB   1.800000e+03  3.000000e+02  1.000000e+00  2.400000e+03                      |>0134
+        K-INFINITE =  0.653576
+        K-INFINITE =  0.653139
+        K-INFINITE =  0.653135
+        K-INFINITE =  0.653135
+>|$Flux calculation - Time, Tfuel, Dmod, CB   2.000000e+03  3.000000e+02  1.000000e+00  2.400000e+03                      |>0134
+        K-INFINITE =  0.639898
+        K-INFINITE =  0.639443
+        K-INFINITE =  0.639438
+        K-INFINITE =  0.639438
+>|$Flux calculation - Time, Tfuel, Dmod, CB   2.200000e+03  3.000000e+02  1.000000e+00  2.400000e+03                      |>0134
+        K-INFINITE =  0.630422
+        K-INFINITE =  0.629952
+        K-INFINITE =  0.629947
+        K-INFINITE =  0.629947
+        K-INFINITE =  1.058550
+        K-INFINITE =  1.058623
+        K-INFINITE =  1.058623
+>|$Flux calculation - Time, Tfuel, Dmod, CB   2.500000e+00  9.000000e+02  1.000000e+00  2.400000e+03                      |>0134
+        K-INFINITE =  1.029648
+        K-INFINITE =  1.029642
+        K-INFINITE =  1.029642
+>|$Flux calculation - Time, Tfuel, Dmod, CB   5.000000e+00  9.000000e+02  1.000000e+00  2.400000e+03                      |>0134
+        K-INFINITE =  1.027323
+        K-INFINITE =  1.027338
+        K-INFINITE =  1.027338
+>|$Flux calculation - Time, Tfuel, Dmod, CB   1.000000e+01  9.000000e+02  1.000000e+00  2.400000e+03                      |>0134
+        K-INFINITE =  1.024941
+        K-INFINITE =  1.024953
+        K-INFINITE =  1.024953
+>|$Flux calculation - Time, Tfuel, Dmod, CB   2.000000e+01  9.000000e+02  1.000000e+00  2.400000e+03                      |>0134
+        K-INFINITE =  1.022517
+        K-INFINITE =  1.022530
+        K-INFINITE =  1.022530
+>|$Flux calculation - Time, Tfuel, Dmod, CB   3.000000e+01  9.000000e+02  1.000000e+00  2.400000e+03                      |>0134
+        K-INFINITE =  1.021042
+        K-INFINITE =  1.021054
+        K-INFINITE =  1.021054
+>|$Flux calculation - Time, Tfuel, Dmod, CB   4.000000e+01  9.000000e+02  1.000000e+00  2.400000e+03                      |>0134
+        K-INFINITE =  1.019499
+        K-INFINITE =  1.019510
+        K-INFINITE =  1.019510
+>|$Flux calculation - Time, Tfuel, Dmod, CB   5.000000e+01  9.000000e+02  1.000000e+00  2.400000e+03                      |>0134
+        K-INFINITE =  1.017711
+        K-INFINITE =  1.017722
+        K-INFINITE =  1.017721
+>|$Flux calculation - Time, Tfuel, Dmod, CB   1.000000e+02  9.000000e+02  1.000000e+00  2.400000e+03                      |>0134
+        K-INFINITE =  1.006064
+        K-INFINITE =  1.006059
+        K-INFINITE =  1.006058
+>|$Flux calculation - Time, Tfuel, Dmod, CB   1.500000e+02  9.000000e+02  1.000000e+00  2.400000e+03                      |>0134
+        K-INFINITE =  0.992243
+        K-INFINITE =  0.992224
+        K-INFINITE =  0.992224
+>|$Flux calculation - Time, Tfuel, Dmod, CB   2.000000e+02  9.000000e+02  1.000000e+00  2.400000e+03                      |>0134
+        K-INFINITE =  0.977815
+        K-INFINITE =  0.977784
+        K-INFINITE =  0.977784
+>|$Flux calculation - Time, Tfuel, Dmod, CB   2.500000e+02  9.000000e+02  1.000000e+00  2.400000e+03                      |>0134
+        K-INFINITE =  0.963435
+        K-INFINITE =  0.963391
+        K-INFINITE =  0.963391
+>|$Flux calculation - Time, Tfuel, Dmod, CB   3.000000e+02  9.000000e+02  1.000000e+00  2.400000e+03                      |>0134
+        K-INFINITE =  0.949345
+        K-INFINITE =  0.949289
+        K-INFINITE =  0.949289
+>|$Flux calculation - Time, Tfuel, Dmod, CB   4.000000e+02  9.000000e+02  1.000000e+00  2.400000e+03                      |>0134
+        K-INFINITE =  0.922227
+        K-INFINITE =  0.922130
+        K-INFINITE =  0.922129
+>|$Flux calculation - Time, Tfuel, Dmod, CB   5.000000e+02  9.000000e+02  1.000000e+00  2.400000e+03                      |>0134
+        K-INFINITE =  0.896414
+        K-INFINITE =  0.896291
+        K-INFINITE =  0.896290
+>|$Flux calculation - Time, Tfuel, Dmod, CB   6.000000e+02  9.000000e+02  1.000000e+00  2.400000e+03                      |>0134
+        K-INFINITE =  0.871780
+        K-INFINITE =  0.871630
+        K-INFINITE =  0.871629
+>|$Flux calculation - Time, Tfuel, Dmod, CB   7.000000e+02  9.000000e+02  1.000000e+00  2.400000e+03                      |>0134
+        K-INFINITE =  0.848233
+        K-INFINITE =  0.848055
+        K-INFINITE =  0.848054
+>|$Flux calculation - Time, Tfuel, Dmod, CB   8.500000e+02  9.000000e+02  1.000000e+00  2.400000e+03                      |>0134
+        K-INFINITE =  0.814868
+        K-INFINITE =  0.814638
+        K-INFINITE =  0.814637
+>|$Flux calculation - Time, Tfuel, Dmod, CB   1.000000e+03  9.000000e+02  1.000000e+00  2.400000e+03                      |>0134
+        K-INFINITE =  0.784190
+        K-INFINITE =  0.783922
+        K-INFINITE =  0.783920
+        K-INFINITE =  0.783920
+>|$Flux calculation - Time, Tfuel, Dmod, CB   1.150000e+03  9.000000e+02  1.000000e+00  2.400000e+03                      |>0134
+        K-INFINITE =  0.756572
+        K-INFINITE =  0.756267
+        K-INFINITE =  0.756265
+        K-INFINITE =  0.756265
+>|$Flux calculation - Time, Tfuel, Dmod, CB   1.300000e+03  9.000000e+02  1.000000e+00  2.400000e+03                      |>0134
+        K-INFINITE =  0.732248
+        K-INFINITE =  0.731911
+        K-INFINITE =  0.731908
+        K-INFINITE =  0.731908
+>|$Flux calculation - Time, Tfuel, Dmod, CB   1.450000e+03  9.000000e+02  1.000000e+00  2.400000e+03                      |>0134
+        K-INFINITE =  0.711324
+        K-INFINITE =  0.710957
+        K-INFINITE =  0.710954
+        K-INFINITE =  0.710954
+>|$Flux calculation - Time, Tfuel, Dmod, CB   1.600000e+03  9.000000e+02  1.000000e+00  2.400000e+03                      |>0134
+        K-INFINITE =  0.693742
+        K-INFINITE =  0.693350
+        K-INFINITE =  0.693347
+        K-INFINITE =  0.693347
+>|$Flux calculation - Time, Tfuel, Dmod, CB   1.800000e+03  9.000000e+02  1.000000e+00  2.400000e+03                      |>0134
+        K-INFINITE =  0.674984
+        K-INFINITE =  0.674558
+        K-INFINITE =  0.674555
+        K-INFINITE =  0.674555
+>|$Flux calculation - Time, Tfuel, Dmod, CB   2.000000e+03  9.000000e+02  1.000000e+00  2.400000e+03                      |>0134
+        K-INFINITE =  0.660927
+        K-INFINITE =  0.660480
+        K-INFINITE =  0.660477
+        K-INFINITE =  0.660477
+>|$Flux calculation - Time, Tfuel, Dmod, CB   2.200000e+03  9.000000e+02  1.000000e+00  2.400000e+03                      |>0134
+        K-INFINITE =  0.650673
+        K-INFINITE =  0.650211
+        K-INFINITE =  0.650207
+        K-INFINITE =  0.650207
+        K-INFINITE =  1.046012
+        K-INFINITE =  1.046069
+        K-INFINITE =  1.046069
+>|$Flux calculation - Time, Tfuel, Dmod, CB   2.500000e+00  1.500000e+03  1.000000e+00  2.400000e+03                      |>0134
+        K-INFINITE =  1.017584
+        K-INFINITE =  1.017569
+        K-INFINITE =  1.017569
+>|$Flux calculation - Time, Tfuel, Dmod, CB   5.000000e+00  1.500000e+03  1.000000e+00  2.400000e+03                      |>0134
+        K-INFINITE =  1.015346
+        K-INFINITE =  1.015353
+        K-INFINITE =  1.015353
+>|$Flux calculation - Time, Tfuel, Dmod, CB   1.000000e+01  1.500000e+03  1.000000e+00  2.400000e+03                      |>0134
+        K-INFINITE =  1.013137
+        K-INFINITE =  1.013143
+        K-INFINITE =  1.013143
+>|$Flux calculation - Time, Tfuel, Dmod, CB   2.000000e+01  1.500000e+03  1.000000e+00  2.400000e+03                      |>0134
+        K-INFINITE =  1.011034
+        K-INFINITE =  1.011040
+        K-INFINITE =  1.011040
+>|$Flux calculation - Time, Tfuel, Dmod, CB   3.000000e+01  1.500000e+03  1.000000e+00  2.400000e+03                      |>0134
+        K-INFINITE =  1.009837
+        K-INFINITE =  1.009843
+        K-INFINITE =  1.009843
+>|$Flux calculation - Time, Tfuel, Dmod, CB   4.000000e+01  1.500000e+03  1.000000e+00  2.400000e+03                      |>0134
+        K-INFINITE =  1.008548
+        K-INFINITE =  1.008552
+        K-INFINITE =  1.008552
+>|$Flux calculation - Time, Tfuel, Dmod, CB   5.000000e+01  1.500000e+03  1.000000e+00  2.400000e+03                      |>0134
+        K-INFINITE =  1.006996
+        K-INFINITE =  1.006999
+        K-INFINITE =  1.006999
+>|$Flux calculation - Time, Tfuel, Dmod, CB   1.000000e+02  1.500000e+03  1.000000e+00  2.400000e+03                      |>0134
+        K-INFINITE =  0.996329
+        K-INFINITE =  0.996317
+        K-INFINITE =  0.996317
+>|$Flux calculation - Time, Tfuel, Dmod, CB   1.500000e+02  1.500000e+03  1.000000e+00  2.400000e+03                      |>0134
+        K-INFINITE =  0.983329
+        K-INFINITE =  0.983303
+        K-INFINITE =  0.983303
+>|$Flux calculation - Time, Tfuel, Dmod, CB   2.000000e+02  1.500000e+03  1.000000e+00  2.400000e+03                      |>0134
+        K-INFINITE =  0.969677
+        K-INFINITE =  0.969639
+        K-INFINITE =  0.969639
+>|$Flux calculation - Time, Tfuel, Dmod, CB   2.500000e+02  1.500000e+03  1.000000e+00  2.400000e+03                      |>0134
+        K-INFINITE =  0.956084
+        K-INFINITE =  0.956033
+        K-INFINITE =  0.956033
+>|$Flux calculation - Time, Tfuel, Dmod, CB   3.000000e+02  1.500000e+03  1.000000e+00  2.400000e+03                      |>0134
+        K-INFINITE =  0.942818
+        K-INFINITE =  0.942754
+        K-INFINITE =  0.942754
+>|$Flux calculation - Time, Tfuel, Dmod, CB   4.000000e+02  1.500000e+03  1.000000e+00  2.400000e+03                      |>0134
+        K-INFINITE =  0.917487
+        K-INFINITE =  0.917384
+        K-INFINITE =  0.917384
+>|$Flux calculation - Time, Tfuel, Dmod, CB   5.000000e+02  1.500000e+03  1.000000e+00  2.400000e+03                      |>0134
+        K-INFINITE =  0.893612
+        K-INFINITE =  0.893483
+        K-INFINITE =  0.893483
+>|$Flux calculation - Time, Tfuel, Dmod, CB   6.000000e+02  1.500000e+03  1.000000e+00  2.400000e+03                      |>0134
+        K-INFINITE =  0.871006
+        K-INFINITE =  0.870851
+        K-INFINITE =  0.870850
+>|$Flux calculation - Time, Tfuel, Dmod, CB   7.000000e+02  1.500000e+03  1.000000e+00  2.400000e+03                      |>0134
+        K-INFINITE =  0.849524
+        K-INFINITE =  0.849344
+        K-INFINITE =  0.849343
+>|$Flux calculation - Time, Tfuel, Dmod, CB   8.500000e+02  1.500000e+03  1.000000e+00  2.400000e+03                      |>0134
+        K-INFINITE =  0.819224
+        K-INFINITE =  0.818993
+        K-INFINITE =  0.818992
+>|$Flux calculation - Time, Tfuel, Dmod, CB   1.000000e+03  1.500000e+03  1.000000e+00  2.400000e+03                      |>0134
+        K-INFINITE =  0.791395
+        K-INFINITE =  0.791129
+        K-INFINITE =  0.791127
+>|$Flux calculation - Time, Tfuel, Dmod, CB   1.150000e+03  1.500000e+03  1.000000e+00  2.400000e+03                      |>0134
+        K-INFINITE =  0.766254
+        K-INFINITE =  0.765954
+        K-INFINITE =  0.765952
+        K-INFINITE =  0.765952
+>|$Flux calculation - Time, Tfuel, Dmod, CB   1.300000e+03  1.500000e+03  1.000000e+00  2.400000e+03                      |>0134
+        K-INFINITE =  0.743929
+        K-INFINITE =  0.743598
+        K-INFINITE =  0.743595
+        K-INFINITE =  0.743595
+>|$Flux calculation - Time, Tfuel, Dmod, CB   1.450000e+03  1.500000e+03  1.000000e+00  2.400000e+03                      |>0134
+        K-INFINITE =  0.724476
+        K-INFINITE =  0.724117
+        K-INFINITE =  0.724114
+        K-INFINITE =  0.724114
+>|$Flux calculation - Time, Tfuel, Dmod, CB   1.600000e+03  1.500000e+03  1.000000e+00  2.400000e+03                      |>0134
+        K-INFINITE =  0.707848
+        K-INFINITE =  0.707464
+        K-INFINITE =  0.707461
+        K-INFINITE =  0.707461
+>|$Flux calculation - Time, Tfuel, Dmod, CB   1.800000e+03  1.500000e+03  1.000000e+00  2.400000e+03                      |>0134
+        K-INFINITE =  0.689687
+        K-INFINITE =  0.689270
+        K-INFINITE =  0.689267
+        K-INFINITE =  0.689267
+>|$Flux calculation - Time, Tfuel, Dmod, CB   2.000000e+03  1.500000e+03  1.000000e+00  2.400000e+03                      |>0134
+        K-INFINITE =  0.675643
+        K-INFINITE =  0.675205
+        K-INFINITE =  0.675201
+        K-INFINITE =  0.675201
+>|$Flux calculation - Time, Tfuel, Dmod, CB   2.200000e+03  1.500000e+03  1.000000e+00  2.400000e+03                      |>0134
+        K-INFINITE =  0.665045
+        K-INFINITE =  0.664589
+        K-INFINITE =  0.664585
+        K-INFINITE =  0.664585
+ normal end of execution for dragon 5  Version 5.0.12 ($Revision: 3956 $)              

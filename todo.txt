@@ -1,0 +1,6 @@
+1/ Mettre en place un github avec les TPS de l'année et de l'année à venir
+2/ corriger dans les tps2 de l'année le tp avec le Deltat mis 2 fois à 50 j
+3/ Préparer une proc d'évolution assembalge avec une reprise/perturbation en Tfuel ou Tmod (voir insertion de barre)
+4/ Test sur le xénon
+5/ Tester les bilans masses avec FMT
+6/ Spectre en évolution
